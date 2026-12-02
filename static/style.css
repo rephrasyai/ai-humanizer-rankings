@@ -339,3 +339,7 @@ table.rank tbody tr:hover td { background-image: linear-gradient(color-mix(in sr
 
 table.rank .scorecell { min-width: 0; }
 table.rank .scorecell .bar { width: 56px; margin-right: 10px; }
+
+.foot-gh { margin: 6px 0 10px; }
+.foot-gh a { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--fg); }
+.foot-gh a:hover { color: var(--accent); text-decoration: none; }

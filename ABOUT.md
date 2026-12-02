@@ -26,4 +26,5 @@ HumanizerBench by WriteHuman) and say so on their sites.
 ## Credits
 
 Benchmark data from AI Humanizer Benchmark and HumanizerBench, used under CC BY 4.0. Meaning ratings, re-scoring and
-this site: Rephrasy. How the scores are computed: [methodology](../methodology/).
+this site: Rephrasy. How the scores are computed: [methodology](../methodology/). All code and data:
+[github.com/rephrasyai/ai-humanizer-rankings](https://github.com/rephrasyai/ai-humanizer-rankings).

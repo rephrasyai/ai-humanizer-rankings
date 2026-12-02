@@ -29,7 +29,7 @@ the benchmark's similarity agrees with our judges' meaning ratings, text by text
 1. **Meaning is rated by two LLM judges from different vendors** (OpenAI `gpt-6.1-sol` and Google
    `gemini-4-neon`). Each judge sees only the original and the rewrite, never the tool's name, and rates meaning
    from 1 to 5, counts invented details and lists the points that were lost. The full prompt is in
-   `method/judge_prompt.txt` in the repository and on the [proofs page](../proofs/#judge-prompt).
+   `method/judge_prompt.txt` in the [repository](https://github.com/rephrasyai/ai-humanizer-rankings) and on the [proofs page](../proofs/#judge-prompt).
 2. Per text we average the two judges' meaning ratings and map 1-5 to 0-1 as (m - 1) / 4. A tool's meaning is the
    mean over its texts.
 3. **The meaning-drift penalty is dropped**, because meaning is already 32% of the score.
