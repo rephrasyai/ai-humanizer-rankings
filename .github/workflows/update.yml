@@ -38,13 +38,19 @@ jobs:
         run: python -m pipeline.run
       - name: Commit new data
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "${{ github.repository_owner }}"
+          git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
           git add data
           if ! git diff --cached --quiet; then
             git commit -m "Add scored cycles $(date -u +%Y-%m-%d)"
             git push
           fi
-      - name: Mirror to the public repository
+      - name: Copy the files to the public repository
         if: env.MIRROR_TOKEN != ''
-        run: git push "https://x-access-token:${MIRROR_TOKEN}@github.com/rephrasyai/ai-humanizer-rankings.git" HEAD:main
+        run: |
+          url="https://x-access-token:${MIRROR_TOKEN}@github.com/rephrasyai/ai-humanizer-rankings.git"
+          git fetch -q "$url" main:public
+          [ "$(git rev-parse 'HEAD^{tree}')" = "$(git rev-parse 'public^{tree}')" ] && exit 0
+          id="Rephrasy"; mail="185676314+rephrasyai@users.noreply.github.com"
+          c=$(GIT_AUTHOR_NAME=$id GIT_AUTHOR_EMAIL=$mail GIT_COMMITTER_NAME=$id GIT_COMMITTER_EMAIL=$mail git commit-tree 'HEAD^{tree}' -p public -m "$(git log -1 --format=%s)")
+          git push -q "$url" "$c:refs/heads/main"
