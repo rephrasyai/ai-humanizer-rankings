@@ -9,7 +9,7 @@ rewrite and rate whether the content survived.
 ## Who runs this site
 
 This site is run by [Rephrasy](https://rephrasy.ai), which makes an AI humanizer. Rephrasy is one of the tools both
-benchmarks test, so it appears in the rankings here too, marked "ours".
+benchmarks test, so it appears in the rankings here too.
 
 Because of that, the site is built so that nobody has to take our word for anything:
 
