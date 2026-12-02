@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "python3 -m venv .vbuild && .vbuild/bin/pip install -r requirements-site.txt",
+  "buildCommand": ".vbuild/bin/python -m pipeline.build_site",
+  "outputDirectory": "site",
+  "trailingSlash": true
+}

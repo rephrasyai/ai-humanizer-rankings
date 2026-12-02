@@ -1,0 +1,5 @@
+requests==2.34.2
+Jinja2==3.1.6
+Markdown==3.11.4
+openai==3.62.2
+Pillow==11.3.0

@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block body %}
+<article class="prose">
+<h1>Proofs</h1>
+<p>Everything on this site can be checked without trusting us. Clone the <a href="{{ repo_url }}">repository</a> and run <code>python -m pipeline.verify --online</code>: it re-hashes every file, compares each upstream file byte for byte with the benchmark's repository at the recorded commit, re-checks the benchmarks' own proofs, and recomputes every score from the frozen files. It needs no API key.</p>
+
+<h2>Pre-registered method</h2>
+<p>Method version {{ prereg.version }}, hashed {{ prereg.written }}. {{ prereg.note }}</p>
+<table class="hashes"><thead><tr><th>File</th><th>sha256</th></tr></thead><tbody>
+{% for f, h in prereg.files.items() %}<tr><td><code>{{ f }}</code></td><td><code>{{ h }}</code></td></tr>{% endfor %}
+</tbody></table>
+<details id="judge-prompt"><summary>Judge prompt</summary><pre>{{ judge_prompt }}</pre></details>
+
+{% for c in cycles %}
+<h2>{{ c.source_name }} · {{ c.cycle_label }}</h2>
+<ul class="facts">
+  <li>Upstream: <a href="{{ c.commit_url }}">{{ c.repo }} at <code>{{ c.commit[:10] }}</code></a>, fetched {{ c.fetched_at }}</li>
+  <li>Their own commit-reveal (sha256 of the published nonce against their earlier commitment): {% if c.checks.commit_reveal.nonce_sha256_matches %}<span class="pill good">matches</span>{% else %}<span class="pill warn">does not match</span>{% endif %}</li>
+  {% if c.checks.upstream_manifest %}<li>Their own manifest hashes for the files we use: {% if c.manifest_ok %}<span class="pill good">all match</span>{% else %}<span class="pill warn">mismatch</span>{% endif %}</li>{% endif %}
+  <li>Their composite recomputed from their own components: largest difference <strong>{{ c.stats.their_composite_max_abs_diff }}</strong> points</li>
+  <li>Judge answers: {{ c.judgments }} with vendor response ids ({{ c.judge_models|join(", ") }})</li>
+  <li>{% if c.preregistered %}Scored under the pre-registered method.{% else %}<span class="pill warn">not pre-registered</span> scored with method v1, which was written after this cycle had been looked at.{% endif %}</li>
+</ul>
+<table class="hashes"><thead><tr><th>File</th><th class="num">Bytes</th><th>sha256</th></tr></thead><tbody>
+{% for f in c.files %}<tr><td><a href="{{ f.url }}"><code>{{ f.name }}</code></a></td><td class="num">{{ f.bytes }}</td><td><code>{{ f.sha256 }}</code></td></tr>{% endfor %}
+</tbody></table>
+{% endfor %}
+</article>
+{% endblock %}

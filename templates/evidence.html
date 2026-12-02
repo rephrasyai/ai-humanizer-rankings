@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% from "_evidence.html" import card, legend with context %}
+{% block body %}
+<section class="intro">
+  <p class="eyebrow">Updated {{ month }}</p>
+  <h1>Where the benchmarks' meaning score gets it wrong</h1>
+  <p class="lede">The benchmarks decide whether a rewrite kept the meaning by checking if it uses similar words. That misses made-up facts, and it punishes good rewrites that say the same thing in other words. Here are real examples, with every problem marked in the text.</p>
+</section>
+
+<section class="tiles" aria-label="Their check against the judges">
+  <div class="tile"><div class="big">{{ check.kept_invented }} <span class="vs">of</span> {{ check.kept }}</div><p><strong>rewrites the benchmarks rated "meaning kept"</strong> contain made-up details.</p></div>
+  <div class="tile"><div class="big">{{ check.kept_low }}</div><p><strong>of those got 3 out of 5 or less</strong> from our judges and still passed.</p></div>
+  <div class="tile"><div class="big">{{ check.penalised_fine }} <span class="vs">of</span> {{ check.penalised }}</div><p><strong>rewrites they marked down</strong> for changing the meaning were actually fine.</p></div>
+</section>
+
+{{ legend() }}
+
+<section>
+  <h2>Passed, but full of made-up details</h2>
+  <p class="note">The benchmark said these rewrites kept the meaning. One per humanizer, the worst case.</p>
+  {% for e in missed %}{{ card(e, open=loop.first) }}{% endfor %}
+</section>
+
+<section>
+  <h2>Marked down, but actually fine</h2>
+  <p class="note">The benchmark said these rewrites changed the meaning. Our judges found nothing wrong.</p>
+  {% for e in penalised %}{{ card(e) }}{% endfor %}
+</section>
+
+<p>More in the data: {% for c in cycles %}<a href="{{ root }}{{ c.path }}?only=penalised&amp;meaning=high#texts">marked down but fine ({{ c.source_name }})</a> · <a href="{{ root }}{{ c.path }}?only=invented#texts">3+ made-up details ({{ c.source_name }})</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+{% endblock %}

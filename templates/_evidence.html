@@ -1,0 +1,27 @@
+{% from "_logo.html" import logo with context %}
+{% macro card(e, open=false, show_tool=true) %}{% set x = e.x %}
+<article class="ev-card">
+  <header class="ev-head">
+    <div class="ev-title">{% if show_tool %}{{ logo(e.id, e.name, 20) }} <a class="plain" href="{{ root }}humanizers/{{ e.id }}/">{{ e.name }}</a> · {% endif %}{{ x.category|cat }} <span class="muted">· {{ e.c.source_name }} {{ e.c.cycle_label }}</span></div>
+    <div class="ev-verdicts">
+      <span class="verdict-chip {{ 'kept' if e.kept else 'pen' }}"><b>Benchmark said:</b> {{ "meaning kept" if e.kept else "meaning changed, marked down" }}</span>
+      <span class="verdict-chip judges m{{ x.bucket }}"><b>Our judges:</b> {% for j, v in x.meaning.items() %}{{ v }}{% if not loop.last %} and {% endif %}{% endfor %} out of 5</span>
+    </div>
+  </header>
+  {% if e.problems %}
+  <ol class="ev-notes">
+    {% for it in e.problems %}<li value="{{ it.n }}"><span class="tag {{ it.kind }}">{{ {"invented": "made up", "changed": "changed", "dropped": "left out"}[it.kind] }}</span>
+      {% if it.kind == "changed" %}<q class="o">{{ it.original_quote }}</q> → <q>{{ it.rewrite_quote }}</q>{% elif it.kind == "dropped" %}<q class="o">{{ it.original_quote }}</q>{% else %}<q>{{ it.rewrite_quote }}</q>{% endif %}
+      <span class="why">{{ it.note }}</span></li>{% endfor %}
+  </ol>
+  {% else %}
+  <p class="ev-clean">Nothing made up, changed or left out. The rewrite is fine.</p>
+  {% endif %}
+  <details class="ev-texts"{% if open %} open{% endif %}>
+    <summary>Show both texts with the problems marked</summary>
+    <div class="pair"><div><h4>Original</h4><p>{{ e.input_html|safe }}</p></div><div><h4>Rewrite by {{ e.name }}</h4><p>{{ e.output_html|safe }}</p></div></div>
+  </details>
+</article>
+{% endmacro %}
+
+{% macro legend() %}<p class="ev-legend"><mark class="invented">made up</mark> not in the original · <mark class="changed">changed</mark> says something different · <mark class="dropped">left out</mark> missing from the rewrite</p>{% endmacro %}

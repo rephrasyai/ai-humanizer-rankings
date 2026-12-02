@@ -1,0 +1,127 @@
+{% extends "base.html" %}
+{% from "_logo.html" import logo with context %}
+{% from "_evidence.html" import card, legend with context %}
+{% block body %}
+<section class="hero-wrap">
+<div class="hero-grid">
+  <div class="hero-copy">
+    <p class="eyebrow">Best AI humanizers · {{ month }}</p>
+    <h1>Similarity <span class="hl">isn't meaning.</span></h1>
+    <p class="lede"><strong>The public humanizer benchmarks check meaning by how similar the words are.</strong> So tools that make things up still pass, and good rewrites get marked down. We have AI judges actually read every rewrite, and rank the tools again.</p>
+    <div class="cta">
+      <a class="btn primary" href="#rankings">See the rankings ↓</a>
+      <a class="btn secondary" href="{{ root }}compare/">Compare two tools</a>
+      <a class="btn link" href="{{ root }}reports/{{ report_key }}/">{{ month }} report →</a>
+    </div>
+  </div>
+  <aside class="leader-card" aria-label="Currently leading">
+    <div class="lc-head"><span>Leading this month</span><span class="mono muted">{{ month }}</span></div>
+    <div class="tabs" role="tablist" data-tabs>
+      {% for c in cycles %}<button type="button" role="tab" aria-selected="{{ 'true' if loop.first else 'false' }}" data-tab="{{ loop.index0 }}">{{ c.source_name }}</button>{% endfor %}
+    </div>
+    {% for c in cycles %}
+    <div class="lc-panel" role="tabpanel" data-panel="{{ loop.index0 }}">
+      {% for t in c.tools[:3] %}
+      <div class="lrow">
+        <span class="lrank">{{ t.our_rank }}</span>
+        {{ logo(t.id, t.name, 34, "lc-logo") }}
+        <div class="lname"><a href="{{ root }}humanizers/{{ t.id }}/">{{ t.name }}</a><div class="lbar"><i style="width: {{ t.our_composite }}%"></i></div></div>
+        <div class="lscore">{{ "%.1f"|format(t.our_composite) }}<small>{% if t.delta > 0 %}<span class="up">▲{{ t.delta }}</span> was #{{ t.their_rank }}{% elif t.delta < 0 %}<span class="down">▼{{ -t.delta }}</span> was #{{ t.their_rank }}{% else %}was #{{ t.their_rank }} too{% endif %}</small></div>
+      </div>
+      {% endfor %}
+      <div class="lc-foot"><span class="muted">All {{ c.tools|length }} ranked below</span><a href="{{ root }}{{ c.path }}">Full results →</a></div>
+    </div>
+    {% endfor %}
+  </aside>
+</div>
+</section>
+
+{% if ex %}
+<section class="explainer">
+  <h2>Why "similarity" is the wrong test</h2>
+  <p class="note">A similarity score compares which words and topics two texts share. Same topic, similar words: high score. It never reads what the text actually says.</p>
+  <div class="ex-grid">
+    {% if ex.bad %}{% set e = ex.bad.e %}{% set it = ex.bad.it %}
+    <div class="ex-card bad">
+      <p class="ex-kicker">Wrong, but "similar"</p>
+      <div class="ex-quote"><span>Original</span>“{{ it.original_quote or "…" }}”</div>
+      <div class="ex-quote"><span>{{ e.name }}</span>“{{ it.rewrite_quote }}”</div>
+      <div class="ex-verdicts"><span class="v yes">Benchmark: ✓ meaning kept <small>similarity {{ "%.2f"|format(e.x.their_similarity) }}</small></span><span class="v no">Our judges: ✗ {{ it.note|lower|replace(".", "") }}</span></div>
+    </div>
+    {% endif %}
+    {% if ex.good %}{% set e = ex.good.e %}
+    <div class="ex-card good">
+      <p class="ex-kicker">Right, but "not similar"</p>
+      <div class="ex-quote"><span>Original</span>“{{ ex.good.orig }}”</div>
+      <div class="ex-quote"><span>{{ e.name }}</span>“{{ ex.good.rew }}”</div>
+      <div class="ex-verdicts"><span class="v no">Benchmark: ✗ meaning changed <small>similarity {{ "%.2f"|format(e.x.their_similarity) }}</small></span><span class="v yes">Our judges: ✓ {% for j, v in e.x.meaning.items() %}{{ v }}{% if not loop.last %} and {% endif %}{% endfor %} out of 5</span></div>
+    </div>
+    {% endif %}
+  </div>
+  <p class="ex-more"><a href="{{ root }}evidence/">More examples, every problem marked →</a></p>
+</section>
+{% endif %}
+
+<section class="tiles" aria-label="Key findings">
+  <div class="tile">
+    <div class="big">{{ check.kept_invented }} <span class="vs">of</span> {{ check.kept }}</div>
+    <p><strong>rewrites the benchmarks rated "meaning kept"</strong> contain made-up details.</p>
+  </div>
+  <div class="tile">
+    <div class="big">{{ check.penalised_fine }} <span class="vs">of</span> {{ check.penalised }}</div>
+    <p><strong>rewrites they marked down</strong> for changing the meaning were actually fine.</p>
+  </div>
+  <div class="tile">
+    <div class="big"><span class="up">▲{{ f.up[0] }}</span> <span class="down">▼{{ -f.down[0] }}</span></div>
+    <p><strong>Biggest ranking changes:</strong> {{ f.up[1] }} up {{ f.up[0] }} places, {{ f.down[1] }} down {{ -f.down[0] }}.</p>
+  </div>
+  <div class="tile">
+    <div class="big">{{ "{:,}".format(f.ratings) }}</div>
+    <p><strong>AI judge ratings, all public,</strong> so you can <a href="{{ root }}proofs/">check every number</a>.</p>
+  </div>
+</section>
+
+
+{% for c in cycles %}
+<section class="cycle"{% if loop.first %} id="rankings"{% endif %}>
+  <div class="cycle-head">
+    <h2>{{ c.cycle_label }} {{ c.source_name }}, re-scored</h2>
+    <a href="{{ root }}{{ c.path }}">All texts and details →</a>
+  </div>
+  <p class="meta">{{ c.tools|length }} humanizers · {{ c.texts_per_tool }} texts each · {{ c.detector_count }} detectors</p>
+  <p class="sumline">As of {{ c.cycle_label }}, the top-ranked AI humanizer on {{ c.source_name }}, re-scored for meaning, is <a href="{{ root }}humanizers/{{ c.tools[0].id }}/">{{ c.tools[0].name }}</a>, scoring {{ "%.1f"|format(c.tools[0].our_composite) }} out of 100.</p>
+  <div class="split">
+    <figure class="card">
+      <figcaption>Their ranking (left) vs ours (right)</figcaption>
+      {{ c.slope_svg|safe }}
+    </figure>
+    <div class="card movers">
+      <h3>Why the order changes</h3>
+      <ul>{% for m in c.movers %}<li>{{ logo(m.id, m.name, 18) }} <a class="plain" href="{{ root }}humanizers/{{ m.id }}/"><b>{{ m.name }}</b></a> {% if m.delta > 0 %}<span class="up">▲{{ m.delta }}</span>{% else %}<span class="down">▼{{ -m.delta }}</span>{% endif %}: {{ m.why }}</li>{% endfor %}</ul>
+      <p class="legend">Everything else is the benchmark's own test result: how often each tool got past AI detectors, how readable it was, how steady across text types.</p>
+    </div>
+  </div>
+  {% include "table.html" %}
+</section>
+{% endfor %}
+
+<section class="faq">
+  <h2>Questions</h2>
+  <details open><summary>What is the best AI humanizer right now?</summary>
+    <p>In {{ month }}, {% for c in cycles %}<a href="{{ root }}humanizers/{{ c.tools[0].id }}/">{{ c.tools[0].name }}</a> is first on {{ c.source_name }}{% if not loop.last %} and {% endif %}{% endfor %}. It depends on what you need: if you mainly want to get past AI detectors, look at "Passes detectors". If your text has to stay correct, look at "Keeps meaning" and "Made-up details". You can also <a href="{{ root }}compare/">compare any two tools</a> on the same texts.</p></details>
+  <details><summary>Where do the test results come from?</summary>
+    <p>From two public benchmarks, <a href="https://aihumanizerbenchmark.com">AI Humanizer Benchmark</a> and <a href="https://humanizerbench.com">HumanizerBench</a>. Every month they run AI-written texts through each humanizer, check the results with AI detectors and publish everything. We use their results as they are.</p></details>
+  <details><summary>What do you do differently?</summary>
+    <p>Only one thing: how meaning is checked. The benchmarks compare word patterns, which misses made-up facts and punishes good rewrites that use other words. We have two AI judges read the original and the rewrite and rate whether the content is still right. <a href="{{ root }}evidence/">See examples</a> or <a href="{{ root }}methodology/">read the details</a>.</p></details>
+  <details><summary>How often is this updated?</summary>
+    <p>Every month, as soon as the benchmarks publish new results. It happens automatically.</p></details>
+  <details><summary>Can I check the numbers?</summary>
+    <p>Yes. Every rating and every file is public, and one command recalculates everything. See <a href="{{ root }}proofs/">proofs</a>.</p></details>
+</section>
+
+{% if earlier %}
+<section class="cycle"><h2>Earlier months</h2><ul class="facts">
+{% for c in earlier %}<li><a href="{{ root }}{{ c.path }}">{{ c.source_name }} · {{ c.cycle_label }}</a></li>{% endfor %}
+</ul></section>
+{% endif %}
+{% endblock %}

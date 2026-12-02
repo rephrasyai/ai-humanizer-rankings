@@ -1,0 +1,4755 @@
+{
+  "cycle": "December 2026",
+  "generated_at": "2026-12-01T23:46:10.889Z",
+  "methodology_version": "1.3.0",
+  "scoring_version": "1.4.0",
+  "prompt_set_version": "1.0.0",
+  "source_model_versions": {
+    "google": "gemini-3.8-flash",
+    "openai": "gpt-6-sol",
+    "anthropic": "claude-sonnet-5-5"
+  },
+  "placeholders_used": {
+    "howto_blog": {
+      "TASK": "prepare for a coding-interview loop"
+    },
+    "lit_review": {
+      "TOPIC": "the rise of long-form podcasts as a primary news source"
+    },
+    "cover_letter": {
+      "ROLE": "supply-chain logistics coordinator"
+    },
+    "landing_copy": {
+      "THING": "introducing a puppy to a multi-pet household"
+    },
+    "news_article": {
+      "TOPIC": "remote work and the future of office culture"
+    },
+    "product_desc": {
+      "ITEM": "a magnetic phone wallet for everyday carry"
+    },
+    "listicle_blog": {
+      "THING": "starting a small backyard vegetable garden"
+    },
+    "discussion_post": {
+      "PROMPT": "In what ways has streaming changed the economics of independent music?"
+    },
+    "personal_statement": {
+      "FIELD": "atmospheric chemistry"
+    },
+    "argumentative_essay": {
+      "TOPIC": "urban housing affordability"
+    }
+  },
+  "cycle_sample_count": 30,
+  "recording_sessions": [
+    {
+      "id": "4f3db3e3-e3db-46ac-811e-d709af7da4d1",
+      "humanizer_slug": "humbot",
+      "started_at": "2026-12-01T17:48:28.976078+00:00",
+      "ended_at": "2026-12-01T18:08:05.395+00:00",
+      "total_duration_ms": 1175311,
+      "segment_count": 1,
+      "segment_urls": [
+        "https://jdcvoktccshfzbydibaa.supabase.co/storage/v1/object/sign/recordings/December%202026/a6c415a5-ba04-4850-8290-55e9e56b93d5/humbot/4f3db3e3-e3db-46ac-811e-d709af7da4d1/recording.webm?token=eyJraWQiOiI3YjNjMWRlOC04YjRiLTRjNGMtYTNmMS0xNGYyMjM5NDAzYjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJyZWNvcmRpbmdzL0RlY2VtYmVyIDIwMjYvYTZjNDE1YTUtYmEwNC00ODUwLTgyOTAtNTVlOWU1NmI5M2Q1L2h1bWJvdC80ZjNkYjNlMy1lM2RiLTQ2YWMtODExZS1kNzA5YWY3ZGE0ZDEvcmVjb3JkaW5nLndlYm0iLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2MTY4NzY2LCJleHAiOjE4Mjc3MDQ3NjZ9.nc4YRPSp_xhA9sNJP5SarnHSq5i37X5cOme5Lw1r9nU"
+      ],
+      "test_markers": [
+        {
+          "test_id": "0b88db5c-7fb2-4848-a7e6-a58fa22b319d",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 58452
+        },
+        {
+          "test_id": "129485d4-181d-48dc-bfad-3b162242634a",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 137036
+        },
+        {
+          "test_id": "170f1f58-6dec-4f6b-8a78-94f22d102f99",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 173501
+        },
+        {
+          "test_id": "1a9c5df0-7e21-4926-b5e3-c8a04c933055",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 210235
+        },
+        {
+          "test_id": "1e47767d-122b-4f4f-a18c-0e28d89648ac",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 248517
+        },
+        {
+          "test_id": "30670148-082d-490f-8d24-9307ed8e7010",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 281818
+        },
+        {
+          "test_id": "3543ef11-fcaf-4117-add6-c1582e23cd6b",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 318101
+        },
+        {
+          "test_id": "36facf3f-64f4-4533-9e86-9bdfc20c8242",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 355001
+        },
+        {
+          "test_id": "43fc25ff-d9f6-48e8-95f3-752a32a93823",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 416917
+        },
+        {
+          "test_id": "45836131-84a2-4da0-9b18-a999d422ed98",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 453684
+        },
+        {
+          "test_id": "5b9ece3b-3190-49f9-b090-45eafeca4f02",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 519600
+        },
+        {
+          "test_id": "5d79aa9c-725b-462e-9b86-b64f29bbc82c",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 561950
+        },
+        {
+          "test_id": "5ef0cced-fc0e-484c-811b-02e79eee1e82",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 609299
+        },
+        {
+          "test_id": "610f980e-de31-4d7d-990a-fb7ef86ce7ec",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 639399
+        },
+        {
+          "test_id": "78caac13-6632-4b56-a7dc-3cca6dd19819",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 668866
+        },
+        {
+          "test_id": "7b59e140-fd3d-4e2b-adae-94e1eebe673e",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 710599
+        },
+        {
+          "test_id": "8874c515-74ed-45cb-bb1e-4682059edf71",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 753615
+        },
+        {
+          "test_id": "8b01a849-3791-4ce6-b501-b48ee936441a",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 797449
+        },
+        {
+          "test_id": "9a238361-3331-48a5-8fdd-cc539205598c",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 833115
+        },
+        {
+          "test_id": "a814f7fc-ac13-471b-a90d-83fa08410780",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 874048
+        },
+        {
+          "test_id": "b759d025-1e9b-4317-b524-d32c614c6219",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 986946
+        },
+        {
+          "test_id": "cc8eae6f-569c-4949-8b53-c6a9f36963d4",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 995513
+        },
+        {
+          "test_id": "d1eadcbb-6c0e-4a3c-bf14-55786e007d62",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 998880
+        },
+        {
+          "test_id": "d47c7d0a-078a-45b4-a483-0aa466d967be",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 1001846
+        },
+        {
+          "test_id": "d5435f63-ebe4-472d-b735-c0f1997e4eae",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 1004697
+        },
+        {
+          "test_id": "d865ac87-8ab5-42e4-b01c-5d756dc51296",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 1007796
+        },
+        {
+          "test_id": "d88ccb22-2842-4f0b-945d-f5391822cc1e",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 1010913
+        },
+        {
+          "test_id": "e2d47309-4998-4d26-9077-7ab1c26cfaae",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 1014497
+        },
+        {
+          "test_id": "f6a1f7aa-6670-43d9-8c06-cd5ddd624313",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 1020613
+        },
+        {
+          "test_id": "f820cba6-b3aa-41d1-bfcc-a254c0474fca",
+          "humanizer_slug": "humbot",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 1025530
+        }
+      ]
+    },
+    {
+      "id": "6538d4ac-00b8-476e-b8ec-6080d28cfd58",
+      "humanizer_slug": "clever-ai-humanizer",
+      "started_at": "2026-12-01T17:50:05.18677+00:00",
+      "ended_at": "2026-12-01T18:08:04.806+00:00",
+      "total_duration_ms": 1078752,
+      "segment_count": 1,
+      "segment_urls": [
+        "https://jdcvoktccshfzbydibaa.supabase.co/storage/v1/object/sign/recordings/December%202026/71185791-c8d8-49f1-9798-c32043485287/clever-ai-humanizer/6538d4ac-00b8-476e-b8ec-6080d28cfd58/recording.webm?token=eyJraWQiOiI3YjNjMWRlOC04YjRiLTRjNGMtYTNmMS0xNGYyMjM5NDAzYjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJyZWNvcmRpbmdzL0RlY2VtYmVyIDIwMjYvNzExODU3OTEtYzhkOC00OWYxLTk3OTgtYzMyMDQzNDg1Mjg3L2NsZXZlci1haS1odW1hbml6ZXIvNjUzOGQ0YWMtMDBiOC00NzZlLWI4ZWMtNjA4MGQyOGNmZDU4L3JlY29yZGluZy53ZWJtIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjE2ODc2NywiZXhwIjoxODI3NzA0NzY3fQ.FYQyOpbQtct0MC5383P-t70VLvmN2b4EIdZiRkFtjro"
+      ],
+      "test_markers": [
+        {
+          "test_id": "161340d4-608c-4b8f-8faf-9bbf3404808a",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 34820
+        },
+        {
+          "test_id": "1b702748-339a-4db1-b49a-a2b5baf0465e",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 81670
+        },
+        {
+          "test_id": "20624ce5-00ba-4476-8ac3-2ba3b9964fc5",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 112735
+        },
+        {
+          "test_id": "24c353aa-2358-45ff-8f60-195d8404ab8a",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 144354
+        },
+        {
+          "test_id": "26dd08e2-1095-462c-bf04-c6786f59ec28",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 180134
+        },
+        {
+          "test_id": "486458a9-0d64-4dec-87c5-88a62a1f7f44",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 213872
+        },
+        {
+          "test_id": "491d9b31-be22-42a5-9c7c-df783551df30",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 246683
+        },
+        {
+          "test_id": "51b460f6-bb1a-4e80-8ebf-09094045344a",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 316182
+        },
+        {
+          "test_id": "59642327-d6a8-46c3-861d-38f94d0b7520",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 344300
+        },
+        {
+          "test_id": "59b19590-76c4-4ac8-bfa5-da6dcab8716e",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 367582
+        },
+        {
+          "test_id": "60c394d6-9351-4282-82e6-1b6a7eece4b1",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 401871
+        },
+        {
+          "test_id": "6a461b4c-1f80-4438-9b8c-a6d18fe7b254",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 435464
+        },
+        {
+          "test_id": "6edf7c76-0669-4e7b-ac3f-1d3b8d769d36",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 469630
+        },
+        {
+          "test_id": "732e463e-a2a5-4322-a23f-7e3e8da0d453",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 492763
+        },
+        {
+          "test_id": "756f24b1-17fe-47f0-b171-2c38c4e32771",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 517214
+        },
+        {
+          "test_id": "812d1ef6-83ba-4aba-91f9-65079e1621d5",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 559646
+        },
+        {
+          "test_id": "81fe97fa-342e-4df7-8173-aaa6c2f5d541",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 592881
+        },
+        {
+          "test_id": "942b0a67-fe5a-4437-8c69-3e61c4f4fa9f",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 627396
+        },
+        {
+          "test_id": "97aded5f-4aca-40b5-8d71-61afcb849f7c",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 679044
+        },
+        {
+          "test_id": "9a35e50a-203d-4a9f-a6c7-8e9928cd086a",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 717262
+        },
+        {
+          "test_id": "a61c6848-3475-4629-a36a-7273d43fb848",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 749177
+        },
+        {
+          "test_id": "a95b474f-cbc9-41b4-99a0-387fa44b8dce",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 784677
+        },
+        {
+          "test_id": "ab981e9a-f85f-43a0-9397-1499df8131aa",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 821077
+        },
+        {
+          "test_id": "b2bd2fa9-8785-4c49-9887-8b4bed9990c7",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 870892
+        },
+        {
+          "test_id": "b7cb9577-3da5-4689-8f77-307597931ef9",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 901294
+        },
+        {
+          "test_id": "cb4b02ae-e1c5-40c3-bb49-a3e4ffee0f47",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 934259
+        },
+        {
+          "test_id": "e2a866e2-37e7-4b9d-9ed0-8e87cd78e6c2",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 969107
+        },
+        {
+          "test_id": "e8e23e7c-ce73-45d6-add7-3212737d379c",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 1006007
+        },
+        {
+          "test_id": "ee5e6aa7-77b7-4fbc-b6e2-17d9e3121f28",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 1045890
+        },
+        {
+          "test_id": "fdb1afa7-22ec-4e02-a718-1afcea6cdcc5",
+          "humanizer_slug": "clever-ai-humanizer",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 1078156
+        }
+      ]
+    },
+    {
+      "id": "d5cfbad6-c2d2-485c-ad48-4350d3eb7377",
+      "humanizer_slug": "ryne",
+      "started_at": "2026-12-01T18:55:25.17566+00:00",
+      "ended_at": "2026-12-01T19:04:16.464+00:00",
+      "total_duration_ms": 525497,
+      "segment_count": 1,
+      "segment_urls": [
+        "https://jdcvoktccshfzbydibaa.supabase.co/storage/v1/object/sign/recordings/December%202026/71185791-c8d8-49f1-9798-c32043485287/ryne/d5cfbad6-c2d2-485c-ad48-4350d3eb7377/recording.webm?token=eyJraWQiOiI3YjNjMWRlOC04YjRiLTRjNGMtYTNmMS0xNGYyMjM5NDAzYjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJyZWNvcmRpbmdzL0RlY2VtYmVyIDIwMjYvNzExODU3OTEtYzhkOC00OWYxLTk3OTgtYzMyMDQzNDg1Mjg3L3J5bmUvZDVjZmJhZDYtYzJkMi00ODVjLWFkNDgtNDM1MGQzZWI3Mzc3L3JlY29yZGluZy53ZWJtIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjE2ODc2NywiZXhwIjoxODI3NzA0NzY3fQ.lyjHa1X-fGfPtKlcARZ2m2URkDTnZyEuxE_qYT22y8A"
+      ],
+      "test_markers": [
+        {
+          "test_id": "0632486c-d2e0-4fe7-8d72-4832bda8f104",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 17766
+        },
+        {
+          "test_id": "10107af8-bf2d-4d32-9b45-78b1ec25588f",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 32627
+        },
+        {
+          "test_id": "14e65c62-bb42-4d8b-ba4b-79532406c505",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 51360
+        },
+        {
+          "test_id": "1982f6c1-e5e2-46fa-8880-57e4d83500f0",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 67811
+        },
+        {
+          "test_id": "2575d57e-c19e-4e69-bd03-61490ac94f17",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 88513
+        },
+        {
+          "test_id": "33458b5c-cbc2-4bbb-b6df-727be4ce1c5e",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 104793
+        },
+        {
+          "test_id": "39806608-d238-485c-b9d1-b0fb1b4a174a",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 126760
+        },
+        {
+          "test_id": "403912e1-7a9f-4a4f-91a9-271056c6b523",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 144661
+        },
+        {
+          "test_id": "46740f30-81ed-4492-b82f-be3dfe1580da",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 161843
+        },
+        {
+          "test_id": "4d77b29b-9588-4696-822d-10cc6f2e56c3",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 180210
+        },
+        {
+          "test_id": "52a0202c-c403-4a57-aa74-9864249395e6",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 195377
+        },
+        {
+          "test_id": "63cdc857-e8c3-4011-91b7-21404355d2d8",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 211228
+        },
+        {
+          "test_id": "6794a405-f9c7-43c8-bfdf-263dadaa1826",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 229144
+        },
+        {
+          "test_id": "707a6ed4-c50e-4ab8-b78f-1e2e39cc98e1",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 247432
+        },
+        {
+          "test_id": "71436d94-f158-426f-9864-7d99c122e055",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 262594
+        },
+        {
+          "test_id": "8207d062-857b-477e-807d-62531f82db51",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 279045
+        },
+        {
+          "test_id": "877df937-ee8e-4132-b08c-0c8408c99b55",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 297512
+        },
+        {
+          "test_id": "8c9beac2-2d77-42f8-90b8-84b149e460e8",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 314461
+        },
+        {
+          "test_id": "9eb35e9d-0b41-4347-92cd-be72620c7d1b",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 332782
+        },
+        {
+          "test_id": "a1df4e8e-da39-4c16-af30-3e8b425fe7b0",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 348594
+        },
+        {
+          "test_id": "a67f1b8a-8748-4241-afaa-0af7e97938a6",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 369560
+        },
+        {
+          "test_id": "b5395560-871b-4d07-9bd2-738a43a05a17",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 387243
+        },
+        {
+          "test_id": "cb4adea6-c6b8-4a13-a158-ceed9500640e",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 403927
+        },
+        {
+          "test_id": "d4b1b073-0332-4d14-bea5-aa67f1f7962d",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 420493
+        },
+        {
+          "test_id": "d4ce076e-d9af-410a-baac-269138e47b6c",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 436310
+        },
+        {
+          "test_id": "e8aa9292-5796-4e90-be29-39e1c042c220",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 453661
+        },
+        {
+          "test_id": "f25977f6-a4b4-4b51-99af-61df0d3caeef",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 470561
+        },
+        {
+          "test_id": "f94f7888-f9f1-4582-bbf8-8b720576f081",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 488077
+        },
+        {
+          "test_id": "fbe4332f-3aa3-481f-96e4-275c55b3f349",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 507028
+        },
+        {
+          "test_id": "fc7bad4c-536e-4d3b-a4d8-9c8e4aa7a1d8",
+          "humanizer_slug": "ryne",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 524982
+        }
+      ]
+    },
+    {
+      "id": "99893374-d93c-430e-a29c-d9599c8c5cc0",
+      "humanizer_slug": "stealth-writer",
+      "started_at": "2026-12-01T18:55:29.164987+00:00",
+      "ended_at": "2026-12-01T19:01:27.333+00:00",
+      "total_duration_ms": 357030,
+      "segment_count": 1,
+      "segment_urls": [
+        "https://jdcvoktccshfzbydibaa.supabase.co/storage/v1/object/sign/recordings/December%202026/557d66b8-9a0a-4a65-be18-a3a76bd3fcf4/stealth-writer/99893374-d93c-430e-a29c-d9599c8c5cc0/recording.webm?token=eyJraWQiOiI3YjNjMWRlOC04YjRiLTRjNGMtYTNmMS0xNGYyMjM5NDAzYjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJyZWNvcmRpbmdzL0RlY2VtYmVyIDIwMjYvNTU3ZDY2YjgtOWEwYS00YTY1LWJlMTgtYTNhNzZiZDNmY2Y0L3N0ZWFsdGgtd3JpdGVyLzk5ODkzMzc0LWQ5M2MtNDMwZS1hMjljLWQ5NTk5YzhjNWNjMC9yZWNvcmRpbmcud2VibSIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTYxNjg3NjcsImV4cCI6MTgyNzcwNDc2N30.qo4sX91-SX7BE0eVPACzKa42SNyMlxfXzMOHIbccEd0"
+      ],
+      "test_markers": [
+        {
+          "test_id": "14c3d360-3c17-4d79-b252-9e889239779d",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 17957
+        },
+        {
+          "test_id": "19abe131-1a55-42e2-985b-c2d8c1a086ea",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 31595
+        },
+        {
+          "test_id": "1ef8ad9b-5361-468d-8244-71b636d3ae2e",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 44722
+        },
+        {
+          "test_id": "27226489-3ca3-408c-b2aa-a2de9f243b57",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 56632
+        },
+        {
+          "test_id": "27632fbd-571f-47b3-8404-c191af155e25",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 72017
+        },
+        {
+          "test_id": "31884be0-3e53-44c8-81af-c5074219dc11",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 87258
+        },
+        {
+          "test_id": "34d6693c-d47f-4c6f-9194-1ad50662c40f",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 97694
+        },
+        {
+          "test_id": "44231dcf-f99b-40f7-a0aa-00e15eb8379b",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 107910
+        },
+        {
+          "test_id": "4b10b037-920a-4049-be56-0b8577717a5d",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 119676
+        },
+        {
+          "test_id": "4f7042eb-78cb-4339-bce3-6fd727bc468f",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 130305
+        },
+        {
+          "test_id": "51faffa9-4eb1-4a20-9929-e1f8d110dc13",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 140693
+        },
+        {
+          "test_id": "587d0bf4-632e-4563-84d7-8b5c8eb42799",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 150973
+        },
+        {
+          "test_id": "6db7b774-8592-49fa-bbed-43643f7dbbbd",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 165901
+        },
+        {
+          "test_id": "73742594-b5ca-46d2-9c0f-ae929dfe77cd",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 178381
+        },
+        {
+          "test_id": "7d335075-2e19-4648-964a-eb7940bc7882",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 188397
+        },
+        {
+          "test_id": "8b7cc439-7684-4dc1-81b3-cd88e4593032",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 201604
+        },
+        {
+          "test_id": "959f08d7-2eaf-4440-aeef-215792250c2c",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 214991
+        },
+        {
+          "test_id": "a1938e5c-f5ce-49e4-9195-dece535feb3d",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 226618
+        },
+        {
+          "test_id": "a2ef24b0-d584-48b2-aaa4-9938154f3770",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 238673
+        },
+        {
+          "test_id": "a33e5d8f-6727-432e-8eee-e7b5f5fbba43",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 248123
+        },
+        {
+          "test_id": "b6afe79b-6dec-4ae9-b49a-a9b7b1be0d9e",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 257095
+        },
+        {
+          "test_id": "c35f4601-44cc-4965-9d91-a0afa1d391da",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 269141
+        },
+        {
+          "test_id": "c4f0733f-42a2-47c1-a9e5-abb0993aa8fb",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 281540
+        },
+        {
+          "test_id": "ca9ce29c-6d54-4372-b11c-a7e0d31304a6",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 290885
+        },
+        {
+          "test_id": "dc88b556-6392-4b92-861e-a4136fc7e0cf",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 302225
+        },
+        {
+          "test_id": "ee1b6b0e-ff83-4b93-b78c-06b6c4ecdce2",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 311789
+        },
+        {
+          "test_id": "f3de28bf-272d-4e39-bb15-2560d15e2af4",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 322049
+        },
+        {
+          "test_id": "f49e74fb-5d52-4ab8-a6bb-51c4a17e4bcb",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 332429
+        },
+        {
+          "test_id": "fa9e0762-b8ce-422f-94ce-9eb616b46683",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 344852
+        },
+        {
+          "test_id": "fc697e8a-1f99-4b87-bf72-f11a5fe53afb",
+          "humanizer_slug": "stealth-writer",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 356347
+        }
+      ]
+    },
+    {
+      "id": "e0d9e9c8-a722-431f-89ff-7400133d78cf",
+      "humanizer_slug": "walter-writes",
+      "started_at": "2026-12-01T19:01:20.666683+00:00",
+      "ended_at": "2026-12-01T19:15:07.015+00:00",
+      "total_duration_ms": 819229,
+      "segment_count": 1,
+      "segment_urls": [
+        "https://jdcvoktccshfzbydibaa.supabase.co/storage/v1/object/sign/recordings/December%202026/a6c415a5-ba04-4850-8290-55e9e56b93d5/walter-writes/e0d9e9c8-a722-431f-89ff-7400133d78cf/recording.webm?token=eyJraWQiOiI3YjNjMWRlOC04YjRiLTRjNGMtYTNmMS0xNGYyMjM5NDAzYjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJyZWNvcmRpbmdzL0RlY2VtYmVyIDIwMjYvYTZjNDE1YTUtYmEwNC00ODUwLTgyOTAtNTVlOWU1NmI5M2Q1L3dhbHRlci13cml0ZXMvZTBkOWU5YzgtYTcyMi00MzFmLTg5ZmYtNzQwMDEzM2Q3OGNmL3JlY29yZGluZy53ZWJtIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjE2ODc2NywiZXhwIjoxODI3NzA0NzY3fQ.VpwiM_V0K0zxZsOpy3WZHr437u3w5CJ6E0bLm5SjBMw"
+      ],
+      "test_markers": [
+        {
+          "test_id": "01bdd491-9454-4c61-830c-a0d0b7381d42",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 33585
+        },
+        {
+          "test_id": "03b7028b-0140-43bb-97cb-93b7f86ba1a8",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 73400
+        },
+        {
+          "test_id": "135b8b7d-e2f0-4665-877a-8c53d5573076",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 130750
+        },
+        {
+          "test_id": "1b5ad884-f3ae-46a3-93b9-56483548c75d",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 165750
+        },
+        {
+          "test_id": "20388bde-6d0d-4230-9c19-8923ad6d6cfd",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 192082
+        },
+        {
+          "test_id": "28b6b7cd-02cc-4ab9-9470-a9a6f59ffcb1",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 218332
+        },
+        {
+          "test_id": "31913932-ddc8-45d9-ae49-0d8c80dcf34a",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 240933
+        },
+        {
+          "test_id": "32b36333-0f22-47c1-ad9f-8ae1481b7e6e",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 263233
+        },
+        {
+          "test_id": "3514c089-9069-434c-a0fc-fe3aa1bc4c2a",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 279831
+        },
+        {
+          "test_id": "43078057-3e20-4c44-ad7e-a158a9da8f7c",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 299598
+        },
+        {
+          "test_id": "506fc95c-1f1f-4920-9d9f-5321c492d71c",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 319097
+        },
+        {
+          "test_id": "835b4ce1-1d4c-477f-8aa0-71bec85816bc",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 335830
+        },
+        {
+          "test_id": "8c535d09-b307-4d4f-b6ce-21b1dba59405",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 354414
+        },
+        {
+          "test_id": "8d82d138-1dbe-4585-9d99-d630dc4783ec",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 370630
+        },
+        {
+          "test_id": "91a06a20-c0c7-4f22-beb7-f1cc936bff63",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 396714
+        },
+        {
+          "test_id": "92b45ad2-042c-4c07-8b15-44d8a49e67bc",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 428763
+        },
+        {
+          "test_id": "9810fba9-da99-4282-b99d-8cf167ceeb49",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 448496
+        },
+        {
+          "test_id": "9d12b76c-df98-4338-8f90-36e2d3471764",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 467513
+        },
+        {
+          "test_id": "9d677fb9-ec25-4c15-887e-efc460e5b5dd",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 487262
+        },
+        {
+          "test_id": "af4bf293-8c5a-4f89-8f76-90efb26bf83e",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 511812
+        },
+        {
+          "test_id": "c94200f1-02f9-4083-87ae-d2de6b1bfc49",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 531997
+        },
+        {
+          "test_id": "cfad634d-0f5f-4128-984c-3d66874db402",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 548879
+        },
+        {
+          "test_id": "cfb08af4-ae30-479c-bfae-2bc16bd78b21",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 569916
+        },
+        {
+          "test_id": "dcf32b2b-aabf-4e4b-9b7d-a714d38c7e9a",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 597946
+        },
+        {
+          "test_id": "dd78834b-9ad7-4f2f-bf8e-2180b620d48e",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 624346
+        },
+        {
+          "test_id": "f148f4b6-96de-44e6-adb0-b056727992a9",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 644329
+        },
+        {
+          "test_id": "f838c43c-61d5-4d65-8de3-630de37b3df5",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 669695
+        },
+        {
+          "test_id": "fc06893e-e157-4890-a4fc-20120cc8f1d9",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 692412
+        },
+        {
+          "test_id": "fcbf905f-558c-416e-89f2-1f29263e467f",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 713511
+        },
+        {
+          "test_id": "ffac7b1e-ecba-4456-a227-7088dcdea0f4",
+          "humanizer_slug": "walter-writes",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 731378
+        }
+      ]
+    },
+    {
+      "id": "ad5525fc-1c75-47fc-9b7b-f4ee40e3515b",
+      "humanizer_slug": "hix-bypass",
+      "started_at": "2026-12-01T19:01:48.942441+00:00",
+      "ended_at": "2026-12-01T19:15:15.547+00:00",
+      "total_duration_ms": 805880,
+      "segment_count": 1,
+      "segment_urls": [
+        "https://jdcvoktccshfzbydibaa.supabase.co/storage/v1/object/sign/recordings/December%202026/557d66b8-9a0a-4a65-be18-a3a76bd3fcf4/hix-bypass/ad5525fc-1c75-47fc-9b7b-f4ee40e3515b/recording.webm?token=eyJraWQiOiI3YjNjMWRlOC04YjRiLTRjNGMtYTNmMS0xNGYyMjM5NDAzYjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJyZWNvcmRpbmdzL0RlY2VtYmVyIDIwMjYvNTU3ZDY2YjgtOWEwYS00YTY1LWJlMTgtYTNhNzZiZDNmY2Y0L2hpeC1ieXBhc3MvYWQ1NTI1ZmMtMWM3NS00N2ZjLTliN2ItZjRlZTQwZTM1MTViL3JlY29yZGluZy53ZWJtIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjE2ODc2OCwiZXhwIjoxODI3NzA0NzY4fQ.sJGZa11YS2ME8vQXi1ZlgipUFt07QLlrxcECTjyIokE"
+      ],
+      "test_markers": [
+        {
+          "test_id": "0be398ed-5b93-47e4-901f-692a3e5eb2f2",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 45295
+        },
+        {
+          "test_id": "2c9e7cff-938b-4b10-9dad-a8de042e3b6b",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 69756
+        },
+        {
+          "test_id": "3b1f332e-d1bd-4627-993a-6eb97d0e8132",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 91135
+        },
+        {
+          "test_id": "3d3e2a8a-70ad-47f5-9efa-2b61add3dc97",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 119179
+        },
+        {
+          "test_id": "458cd655-c81b-4b33-a9c2-e1bccba40b8a",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 139436
+        },
+        {
+          "test_id": "49c0978d-62c3-45eb-9c1b-c2a46a6987fc",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 164232
+        },
+        {
+          "test_id": "5063c3c6-54f2-4d85-a4cd-9af3a719acd1",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 189517
+        },
+        {
+          "test_id": "6639a8fb-8631-45ac-bd61-1942005e4e39",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 209681
+        },
+        {
+          "test_id": "8ba042d8-aee9-4edc-9d67-c60dd39cc4ea",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 240090
+        },
+        {
+          "test_id": "8c392401-0ab1-4ce5-96fc-f5fe24657bf8",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 270070
+        },
+        {
+          "test_id": "93a9e0d8-058a-4844-9418-ff585707603b",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 300605
+        },
+        {
+          "test_id": "94028d37-ead7-488d-a99c-ce01fd62caca",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 376576
+        },
+        {
+          "test_id": "95e4788d-9735-4db6-889e-da46dfa3b0fe",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 403778
+        },
+        {
+          "test_id": "9adca0ce-ec6f-4cc8-89f9-ba498f7d78ed",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 425446
+        },
+        {
+          "test_id": "a00fc8d6-ccfe-4e2d-80b4-83b3b4e0c42c",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 453780
+        },
+        {
+          "test_id": "a58993a2-655b-402e-89cd-8083c6dedaa0",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 476780
+        },
+        {
+          "test_id": "a72c82a5-e91c-48a9-803e-fdf5b2ce8579",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 497885
+        },
+        {
+          "test_id": "a76abbaf-e2fd-4b32-80c3-308261a0afc9",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 522539
+        },
+        {
+          "test_id": "a8ad39af-2c57-4d43-a659-66c06f186eb0",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 544345
+        },
+        {
+          "test_id": "b36ff429-c62e-4d68-aa9d-9e56fbc549fc",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 567314
+        },
+        {
+          "test_id": "b4859c7c-78a0-4fc7-8481-2f94445811bb",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 587834
+        },
+        {
+          "test_id": "b4d643a9-fb40-4ebd-9daf-cc28095e91e5",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 614281
+        },
+        {
+          "test_id": "bb711978-bb6d-4d62-ab5e-33c60f5c9963",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 634660
+        },
+        {
+          "test_id": "c223cadd-dd34-4c28-a41c-c3bc2f1263cb",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 657596
+        },
+        {
+          "test_id": "c3a38157-6b0d-40e2-ac44-c99d88d114ec",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 680059
+        },
+        {
+          "test_id": "d6d2acb6-bcbd-4a3c-982e-cd7a4c47e435",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 703941
+        },
+        {
+          "test_id": "d7681096-63ae-454c-8a3c-95d8e2d57744",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 738962
+        },
+        {
+          "test_id": "de6ff96f-a341-438c-b6d3-e6cd46468cf9",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 759608
+        },
+        {
+          "test_id": "ee905bde-3093-42bc-8464-ea369066c038",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 782062
+        },
+        {
+          "test_id": "f4c1f370-834d-4cbe-b134-144a2262a774",
+          "humanizer_slug": "hix-bypass",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 805298
+        }
+      ]
+    },
+    {
+      "id": "0ff4062b-82ef-4d8f-948b-425966574ad8",
+      "humanizer_slug": "rephrasy",
+      "started_at": "2026-12-01T19:05:11.830616+00:00",
+      "ended_at": "2026-12-01T19:26:43.45+00:00",
+      "total_duration_ms": 1289760,
+      "segment_count": 1,
+      "segment_urls": [
+        "https://jdcvoktccshfzbydibaa.supabase.co/storage/v1/object/sign/recordings/December%202026/71185791-c8d8-49f1-9798-c32043485287/rephrasy/0ff4062b-82ef-4d8f-948b-425966574ad8/recording.webm?token=eyJraWQiOiI3YjNjMWRlOC04YjRiLTRjNGMtYTNmMS0xNGYyMjM5NDAzYjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJyZWNvcmRpbmdzL0RlY2VtYmVyIDIwMjYvNzExODU3OTEtYzhkOC00OWYxLTk3OTgtYzMyMDQzNDg1Mjg3L3JlcGhyYXN5LzBmZjQwNjJiLTgyZWYtNGQ4Zi05NDhiLTQyNTk2NjU3NGFkOC9yZWNvcmRpbmcud2VibSIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTYxNjg3NjgsImV4cCI6MTgyNzcwNDc2OH0.UYKT44vQmWRRgVAjhEPoUBgyO1w2tixAgJh-lppsRyc"
+      ],
+      "test_markers": [
+        {
+          "test_id": "0122e5c1-37ad-4750-9e7e-275bcea7b71a",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 44133
+        },
+        {
+          "test_id": "2c1349e4-4455-472f-abd0-014b0ee849f2",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 87533
+        },
+        {
+          "test_id": "352e6e69-e77f-496c-a1d0-ebe866e7b766",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 144884
+        },
+        {
+          "test_id": "45c00d1c-eb20-4c00-8e8c-608489a1bbda",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 190985
+        },
+        {
+          "test_id": "4c81e007-593b-41b7-a7b5-5c24cfe5460a",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 218166
+        },
+        {
+          "test_id": "55914db9-fee1-4e2d-9b17-69bcf30c9ce2",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 271085
+        },
+        {
+          "test_id": "56d18357-0ddb-4686-895d-3b621135a055",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 309550
+        },
+        {
+          "test_id": "57a480a1-efe8-4d59-80e2-114f3f38cee9",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 363485
+        },
+        {
+          "test_id": "6514f3f6-71f5-4e2c-9d1d-940f399b0758",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 398717
+        },
+        {
+          "test_id": "683c5761-4cd4-44e1-b593-b7bbda038ecc",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 437835
+        },
+        {
+          "test_id": "694312de-744a-4930-a8b8-c22a72851407",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 484483
+        },
+        {
+          "test_id": "738f706c-86ba-4743-81c4-22fa4b594a13",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 511919
+        },
+        {
+          "test_id": "8d84eeae-2c68-411c-9a67-2cb08769de6c",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 552352
+        },
+        {
+          "test_id": "949ad13a-db9c-47a1-9bc4-ac480e815c27",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 592502
+        },
+        {
+          "test_id": "97254260-3a95-4142-94f8-96dbdb9eb4a3",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 640669
+        },
+        {
+          "test_id": "97d74220-b68c-4326-ab98-0510ac5f60f5",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 677434
+        },
+        {
+          "test_id": "a34d8603-24bc-40c9-8809-8bfacca9009b",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 732201
+        },
+        {
+          "test_id": "c2c338e3-1b71-4652-9079-dbed12fa2b1d",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 774368
+        },
+        {
+          "test_id": "c33b1a66-51c2-4b82-8b76-b2211c315f99",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 819768
+        },
+        {
+          "test_id": "c836df76-e2eb-4183-b0b9-7853e80babcc",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 874668
+        },
+        {
+          "test_id": "ce782ddc-a594-46b3-a31d-a9288daccc6f",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 913336
+        },
+        {
+          "test_id": "d44e907b-694e-45d4-8f2e-f8adee295daa",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 957235
+        },
+        {
+          "test_id": "d4805eb4-f8f7-4735-b805-ba53325a32ac",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 995236
+        },
+        {
+          "test_id": "d54c19d8-38c6-4201-a505-062bbf94a609",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 1040650
+        },
+        {
+          "test_id": "d5838e09-ce62-4512-8345-71c11fccbee3",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 1072300
+        },
+        {
+          "test_id": "e3dfe780-e146-4bf7-b5f9-b5c586b7ed40",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 1114633
+        },
+        {
+          "test_id": "f36e6a80-69e5-4b24-a131-952906ec22aa",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 1164616
+        },
+        {
+          "test_id": "f95698eb-34fd-43ad-b803-b8879b1c55f6",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 1214766
+        },
+        {
+          "test_id": "f9bfe391-ddc6-4116-b1f4-16ce71fe3fd9",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 1243282
+        },
+        {
+          "test_id": "feb5afa2-2379-44e7-a7f1-bbca18bc6562",
+          "humanizer_slug": "rephrasy",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 1289049
+        }
+      ]
+    },
+    {
+      "id": "5d6e681d-d0a7-4573-ad97-82922a73dab1",
+      "humanizer_slug": "undetectable",
+      "started_at": "2026-12-01T19:16:00.742133+00:00",
+      "ended_at": "2026-12-01T19:26:01.692+00:00",
+      "total_duration_ms": 599766,
+      "segment_count": 1,
+      "segment_urls": [
+        "https://jdcvoktccshfzbydibaa.supabase.co/storage/v1/object/sign/recordings/December%202026/557d66b8-9a0a-4a65-be18-a3a76bd3fcf4/undetectable/5d6e681d-d0a7-4573-ad97-82922a73dab1/recording.webm?token=eyJraWQiOiI3YjNjMWRlOC04YjRiLTRjNGMtYTNmMS0xNGYyMjM5NDAzYjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJyZWNvcmRpbmdzL0RlY2VtYmVyIDIwMjYvNTU3ZDY2YjgtOWEwYS00YTY1LWJlMTgtYTNhNzZiZDNmY2Y0L3VuZGV0ZWN0YWJsZS81ZDZlNjgxZC1kMGE3LTQ1NzMtYWQ5Ny04MjkyMmE3M2RhYjEvcmVjb3JkaW5nLndlYm0iLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2MTY4NzY4LCJleHAiOjE4Mjc3MDQ3Njh9.JcwHyCYEPMo6y62VxU4KL6TJRROfF841UMeQ1GrGBqE"
+      ],
+      "test_markers": [
+        {
+          "test_id": "0f141a1b-d3b5-4069-942e-dfe2d4ba0ac7",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 32044
+        },
+        {
+          "test_id": "0f53bb5b-35ac-4e0c-a4a9-772428371fff",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 58949
+        },
+        {
+          "test_id": "1587e9e5-01b2-4c31-9485-47c2826d7297",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 84605
+        },
+        {
+          "test_id": "276f7d2e-940d-4035-b115-7a09d7967516",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 106029
+        },
+        {
+          "test_id": "3f65d91b-6d10-4821-987c-042bd7903717",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 121370
+        },
+        {
+          "test_id": "40acb9e5-19ab-4c0f-bd47-b612b11144b9",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 141592
+        },
+        {
+          "test_id": "442e6d9d-85c8-44b8-9415-c4323c48c84b",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 161167
+        },
+        {
+          "test_id": "4a129a97-73fa-45f8-aa6a-c43ebb399558",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 177750
+        },
+        {
+          "test_id": "5e4aea28-88d6-4462-8221-8dce4196aaa1",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 196098
+        },
+        {
+          "test_id": "680e2f08-ad9d-4c27-94fc-3c25d283d6b2",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 219335
+        },
+        {
+          "test_id": "6b5617b9-0c00-46e6-853c-dd7797c667da",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 238540
+        },
+        {
+          "test_id": "7f9fcf19-0d72-45a2-bbaf-034ea63ec36b",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 260860
+        },
+        {
+          "test_id": "a3f3b487-4056-4aa6-bbb9-0619ce9210bb",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 274804
+        },
+        {
+          "test_id": "a4b8bec8-6582-49d3-bd8b-b7d48b85ba0d",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 291290
+        },
+        {
+          "test_id": "a93d17a5-e9bd-4fc9-ac97-ab97b3a8de93",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 306859
+        },
+        {
+          "test_id": "b787674f-d48a-4fec-9890-4d60918dbab1",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 322536
+        },
+        {
+          "test_id": "c2b3205a-6809-4e44-ab24-1ca8ba2f1a22",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 342388
+        },
+        {
+          "test_id": "c6d1744d-263b-496d-a23e-8447e7d46a22",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 357978
+        },
+        {
+          "test_id": "c79246f9-979e-4fc9-9d73-5812c91e2b8e",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 376227
+        },
+        {
+          "test_id": "c9004b46-a16b-4f70-8533-da273bc80cc3",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 393375
+        },
+        {
+          "test_id": "d30f6a5e-8cce-411f-92a6-fa7ea5986ae9",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 408109
+        },
+        {
+          "test_id": "d6d44f1d-d973-4215-bfb6-319c620c3fcb",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 423348
+        },
+        {
+          "test_id": "de228930-d481-4ef2-8708-0bf8b88ae9ae",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 439857
+        },
+        {
+          "test_id": "de5bf9cd-fb5c-44ca-b9ae-8bf3ea865e84",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 454532
+        },
+        {
+          "test_id": "e6e70ddc-95d3-4812-adca-17311a1d5e0e",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 477027
+        },
+        {
+          "test_id": "ec8c854a-068b-49a6-aae4-71f9aabb84a9",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 499354
+        },
+        {
+          "test_id": "ee11d97c-d901-4c5a-98df-7f9351b8dc1f",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 532029
+        },
+        {
+          "test_id": "f923b71f-a076-4cf0-903c-0239719a17e3",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 545492
+        },
+        {
+          "test_id": "fb4168df-9438-49b4-9e76-870d6d7d18a6",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 560908
+        },
+        {
+          "test_id": "fbf46259-a11b-4fb8-8be8-9396bfb4b19b",
+          "humanizer_slug": "undetectable",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 578390
+        }
+      ]
+    },
+    {
+      "id": "59a6e194-e485-4ded-9708-8b5097ca4fd8",
+      "humanizer_slug": "ai-humanize-io",
+      "started_at": "2026-12-01T19:18:03.164775+00:00",
+      "ended_at": "2026-12-01T19:31:53.047+00:00",
+      "total_duration_ms": 825336,
+      "segment_count": 1,
+      "segment_urls": [
+        "https://jdcvoktccshfzbydibaa.supabase.co/storage/v1/object/sign/recordings/December%202026/a6c415a5-ba04-4850-8290-55e9e56b93d5/ai-humanize-io/59a6e194-e485-4ded-9708-8b5097ca4fd8/recording.webm?token=eyJraWQiOiI3YjNjMWRlOC04YjRiLTRjNGMtYTNmMS0xNGYyMjM5NDAzYjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJyZWNvcmRpbmdzL0RlY2VtYmVyIDIwMjYvYTZjNDE1YTUtYmEwNC00ODUwLTgyOTAtNTVlOWU1NmI5M2Q1L2FpLWh1bWFuaXplLWlvLzU5YTZlMTk0LWU0ODUtNGRlZC05NzA4LThiNTA5N2NhNGZkOC9yZWNvcmRpbmcud2VibSIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTYxNjg3NjgsImV4cCI6MTgyNzcwNDc2OH0.Rc9QQaO05uSRzBbDCP-FuQvn1RwBb-rEWc7Pr_wGuvM"
+      ],
+      "test_markers": [
+        {
+          "test_id": "01f08890-d257-4aa5-a4f0-a1092dfe5195",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 29194
+        },
+        {
+          "test_id": "1f4e39a7-bb0f-4b79-a6d1-8ddc1ce0d128",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 49160
+        },
+        {
+          "test_id": "21b6007c-564d-43f5-9e27-4288412ee62f",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 73110
+        },
+        {
+          "test_id": "26911a4a-2f9a-4de3-a198-295cdcbf3cff",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 104527
+        },
+        {
+          "test_id": "2bf8df98-ef8d-45e0-8f99-08f9493e9599",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 132243
+        },
+        {
+          "test_id": "42b75c59-cae2-4b41-91ed-c161c6c03869",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 155026
+        },
+        {
+          "test_id": "476a3e4f-1cf0-4cd7-b703-630c3eb18422",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 182759
+        },
+        {
+          "test_id": "60fdee74-b3d6-4dc2-9ca0-e356d0e00e3c",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 211742
+        },
+        {
+          "test_id": "6142950c-8bef-4555-90ad-184a45099fdf",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 243442
+        },
+        {
+          "test_id": "635a45c9-ca17-4c6b-ae92-39cbbba96edd",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 271409
+        },
+        {
+          "test_id": "739150f5-ad09-4dea-be9d-657d10fa63e3",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 291775
+        },
+        {
+          "test_id": "7db800b5-b9c2-4cd2-829a-fc16a94b93da",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 349907
+        },
+        {
+          "test_id": "7fc46312-6b3b-4c54-b101-8d8155238563",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 378624
+        },
+        {
+          "test_id": "872b5716-c742-4353-996d-4927bb413c1e",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 397990
+        },
+        {
+          "test_id": "9cd35caf-f8ac-43d0-83b7-731f357f8091",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 420757
+        },
+        {
+          "test_id": "9f336153-5f5c-4297-88b9-36d6931ab90d",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 445990
+        },
+        {
+          "test_id": "a4d73cfe-08ac-4f18-b404-16f9dc6d243b",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 491773
+        },
+        {
+          "test_id": "b8167386-b0fd-4d68-87aa-9f9e42d45a38",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 513172
+        },
+        {
+          "test_id": "c3d07e01-6810-4ffa-ba17-dad3cb93de40",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 536422
+        },
+        {
+          "test_id": "cc07c01b-efbc-4232-8a66-f16cc81a17ea",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 573289
+        },
+        {
+          "test_id": "cdb97856-1b5d-48be-a6d2-fff592514cc5",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 596955
+        },
+        {
+          "test_id": "d0bb9b81-7be0-4991-9ec9-c19d916d359d",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 627738
+        },
+        {
+          "test_id": "d2a2ce7b-0cab-48cb-839f-d150babacba5",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 651404
+        },
+        {
+          "test_id": "d9a62b8e-ea85-476a-9308-42e55136d964",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 674971
+        },
+        {
+          "test_id": "e1f3c508-cd80-4e04-955f-3aceb51df454",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 701754
+        },
+        {
+          "test_id": "eaed49d4-e717-4303-bfa4-466a2d1d2a06",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 719053
+        },
+        {
+          "test_id": "f15fa3e2-91e4-4b04-9075-d717c7d19aa3",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 742753
+        },
+        {
+          "test_id": "f314d221-2d2a-41e4-83b4-e0693c89ce17",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 760387
+        },
+        {
+          "test_id": "fae816a8-5613-4be8-8ee7-fcea562d8191",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 796703
+        },
+        {
+          "test_id": "ff4b2534-e3ad-4a3e-b937-fc7f4e3ba44a",
+          "humanizer_slug": "ai-humanize-io",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 824603
+        }
+      ]
+    },
+    {
+      "id": "386a4e6e-da0d-4871-aacb-55faf2f38762",
+      "humanizer_slug": "stealthgpt",
+      "started_at": "2026-12-01T19:26:18.315031+00:00",
+      "ended_at": "2026-12-01T19:45:49.88+00:00",
+      "total_duration_ms": 1170223,
+      "segment_count": 1,
+      "segment_urls": [
+        "https://jdcvoktccshfzbydibaa.supabase.co/storage/v1/object/sign/recordings/December%202026/557d66b8-9a0a-4a65-be18-a3a76bd3fcf4/stealthgpt/386a4e6e-da0d-4871-aacb-55faf2f38762/recording.webm?token=eyJraWQiOiI3YjNjMWRlOC04YjRiLTRjNGMtYTNmMS0xNGYyMjM5NDAzYjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJyZWNvcmRpbmdzL0RlY2VtYmVyIDIwMjYvNTU3ZDY2YjgtOWEwYS00YTY1LWJlMTgtYTNhNzZiZDNmY2Y0L3N0ZWFsdGhncHQvMzg2YTRlNmUtZGEwZC00ODcxLWFhY2ItNTVmYWYyZjM4NzYyL3JlY29yZGluZy53ZWJtIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjE2ODc2OCwiZXhwIjoxODI3NzA0NzY4fQ.xpghR8ghdJI9vCFovEv4PAd4mVSqiRZ3GY060lIeCxA"
+      ],
+      "test_markers": [
+        {
+          "test_id": "0158ab37-80b6-4bcb-b479-5aea8cfe36aa",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 57789
+        },
+        {
+          "test_id": "0acd03aa-7be9-4cb9-9c97-98b742a1e17c",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 108596
+        },
+        {
+          "test_id": "12fb1adb-644f-429c-981e-604ad532a4c8",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 144646
+        },
+        {
+          "test_id": "137f9381-3289-4418-a840-a41e0f4fbc88",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 177564
+        },
+        {
+          "test_id": "2a2d3bd2-a4bc-42d1-9a7e-f521fee1ebb2",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 221176
+        },
+        {
+          "test_id": "4264e16d-0f4d-4f39-822f-acfafdfb210b",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 276029
+        },
+        {
+          "test_id": "4898461a-915f-40eb-8c0f-17ea7e9de2d5",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 323125
+        },
+        {
+          "test_id": "4c424c49-2e2e-4df4-af87-6c33a125bbbc",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 354153
+        },
+        {
+          "test_id": "4e5db7dd-0adf-49d7-99b2-943541de79f7",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 392185
+        },
+        {
+          "test_id": "4ec65744-1d0c-4c25-9309-426962489324",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 428652
+        },
+        {
+          "test_id": "527ef51e-25b7-48da-be17-809c6f2dde2f",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 463068
+        },
+        {
+          "test_id": "5bc8cb7c-121d-4ed7-ae40-af932c8f4c12",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 492194
+        },
+        {
+          "test_id": "5d753ce6-7c4b-40f7-8c4e-cef4fc41b69c",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 534885
+        },
+        {
+          "test_id": "6c410e67-f143-4313-9650-a5902b57f298",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 563750
+        },
+        {
+          "test_id": "7757215e-3e48-4307-a9e5-0fd78ada2755",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 599807
+        },
+        {
+          "test_id": "7bcacda3-0518-44c7-9747-c0e3e099b5a0",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 624032
+        },
+        {
+          "test_id": "866715e6-d3ed-4f46-90ac-6c02ec9b2631",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 654007
+        },
+        {
+          "test_id": "8a488e03-376d-4681-9674-43fcd57eb408",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 702134
+        },
+        {
+          "test_id": "8dd90c2b-6d4d-4fd0-ac0b-ab0b4654263c",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 740941
+        },
+        {
+          "test_id": "9207ca53-3011-4a60-b0a4-b5a48d124997",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 769665
+        },
+        {
+          "test_id": "9dd14cd2-19d1-4bb0-b0ea-4265622bb5a5",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 806987
+        },
+        {
+          "test_id": "b88775f6-13ed-459b-99d4-c66d0b318626",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 855618
+        },
+        {
+          "test_id": "bc67f1c9-e91a-4817-8e17-e431cd3b30da",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 886520
+        },
+        {
+          "test_id": "befe49c7-470e-4d7b-ae05-128ec00fcd26",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 917640
+        },
+        {
+          "test_id": "c2a4737d-a9b0-4f72-8c95-da1b646cc9bf",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 954430
+        },
+        {
+          "test_id": "c4d139db-d2a5-4a02-b450-ea2ce9bff1f1",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 988172
+        },
+        {
+          "test_id": "cc11c280-8166-40ad-97e2-62403f10f754",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 1027029
+        },
+        {
+          "test_id": "d2dff21e-dfd6-488a-b4cd-06613d749b41",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 1057057
+        },
+        {
+          "test_id": "e20f22ba-b30d-45de-b8bd-0aaeb3a259d4",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 1088737
+        },
+        {
+          "test_id": "e9eff01a-cee3-4e26-9eb0-6ccff694fe3f",
+          "humanizer_slug": "stealthgpt",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 1128256
+        }
+      ]
+    },
+    {
+      "id": "d9343330-c1da-469c-be1c-d61dc4d9915a",
+      "humanizer_slug": "unaimytext",
+      "started_at": "2026-12-01T19:26:54.251899+00:00",
+      "ended_at": "2026-12-01T19:39:43.439+00:00",
+      "total_duration_ms": 766027,
+      "segment_count": 1,
+      "segment_urls": [
+        "https://jdcvoktccshfzbydibaa.supabase.co/storage/v1/object/sign/recordings/December%202026/71185791-c8d8-49f1-9798-c32043485287/unaimytext/d9343330-c1da-469c-be1c-d61dc4d9915a/recording.webm?token=eyJraWQiOiI3YjNjMWRlOC04YjRiLTRjNGMtYTNmMS0xNGYyMjM5NDAzYjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJyZWNvcmRpbmdzL0RlY2VtYmVyIDIwMjYvNzExODU3OTEtYzhkOC00OWYxLTk3OTgtYzMyMDQzNDg1Mjg3L3VuYWlteXRleHQvZDkzNDMzMzAtYzFkYS00NjljLWJlMWMtZDYxZGM0ZDk5MTVhL3JlY29yZGluZy53ZWJtIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjE2ODc2OSwiZXhwIjoxODI3NzA0NzY5fQ.i5mhkuErkW0yuNFpTSFR2ilQgjX-rBknrK7r6I21Nog"
+      ],
+      "test_markers": [
+        {
+          "test_id": "009e1f50-a020-410f-88b6-bc1978b72c81",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 30230
+        },
+        {
+          "test_id": "03dcb4d6-37a6-4086-be5a-0dae33e210bd",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 53263
+        },
+        {
+          "test_id": "106a1ea7-4a7d-42bc-982f-c529eb005808",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 81897
+        },
+        {
+          "test_id": "16fffa5a-a67e-4377-9ac6-d0bf534bf215",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 106697
+        },
+        {
+          "test_id": "241c528d-12b3-47e1-b746-0a6811c73e1e",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 129947
+        },
+        {
+          "test_id": "3204bd09-589f-4fd0-992e-4074fdc2260e",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 155430
+        },
+        {
+          "test_id": "34e429c6-e47a-4493-bbab-577d6263b76e",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 175030
+        },
+        {
+          "test_id": "35ed8cd5-209f-4a5b-ac25-80423f576023",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 206314
+        },
+        {
+          "test_id": "3a381636-dcb7-4d3a-903a-c47b51d743ba",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 229980
+        },
+        {
+          "test_id": "3bd7e55e-feec-4bdd-8c94-cef18bb321a6",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 250997
+        },
+        {
+          "test_id": "434fa7ce-04c7-4f8a-90d5-466d433b8e9e",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 273647
+        },
+        {
+          "test_id": "4a760c6c-838e-4575-9d06-e3cef082438e",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 296765
+        },
+        {
+          "test_id": "56be7534-310a-4178-8fce-9bb330fe3286",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 326997
+        },
+        {
+          "test_id": "577d3a45-71bc-480c-8f91-0e5734e4e629",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 353613
+        },
+        {
+          "test_id": "597b07b3-5afe-4d45-9cf5-8372293508bc",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 377315
+        },
+        {
+          "test_id": "5b8d550a-1fff-49c7-9b60-5b35ef5c4107",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 404914
+        },
+        {
+          "test_id": "5c6cf96f-0217-40c6-9a6f-8455d007a05d",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 424331
+        },
+        {
+          "test_id": "60ec73ad-c20c-48b8-b793-7bf3a121dc88",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 447767
+        },
+        {
+          "test_id": "66d151a3-4755-4911-9f3e-59f6cb525fca",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 467165
+        },
+        {
+          "test_id": "764ab3c6-61f7-4581-89cc-108d3246f8d6",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 499663
+        },
+        {
+          "test_id": "88866750-7f04-4202-9cac-dbeaf9ed3d19",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 524114
+        },
+        {
+          "test_id": "89213286-c90b-4e25-b1f8-fa49e688b6c9",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 562114
+        },
+        {
+          "test_id": "9b62c9a1-6bca-4b0a-b12e-172d6d7b25d5",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 584814
+        },
+        {
+          "test_id": "9c682379-6303-4e41-8ddb-094c273e9165",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 612631
+        },
+        {
+          "test_id": "a8fa9072-ebe9-4a21-80b1-26b5c33b80f2",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 639164
+        },
+        {
+          "test_id": "c73b86ab-4fdd-499b-b272-c690d25dcc9c",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 661931
+        },
+        {
+          "test_id": "cbf02b6d-4007-44e0-b32d-dcf40610d0bd",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 683048
+        },
+        {
+          "test_id": "e1fb46dd-8e4a-449a-ae07-19873bf32459",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 718814
+        },
+        {
+          "test_id": "e75e4195-5711-4e28-a034-a576d43de500",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 743598
+        },
+        {
+          "test_id": "ed21c9a0-c6c3-42cc-971c-a64e25fd7aa1",
+          "humanizer_slug": "unaimytext",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 765330
+        }
+      ]
+    },
+    {
+      "id": "5a18dc77-952e-45e9-ac1b-d8e45daf35cb",
+      "humanizer_slug": "grammarly",
+      "started_at": "2026-12-01T19:33:16.222314+00:00",
+      "ended_at": "2026-12-01T19:41:49.52+00:00",
+      "total_duration_ms": 511152,
+      "segment_count": 1,
+      "segment_urls": [
+        "https://jdcvoktccshfzbydibaa.supabase.co/storage/v1/object/sign/recordings/December%202026/a6c415a5-ba04-4850-8290-55e9e56b93d5/grammarly/5a18dc77-952e-45e9-ac1b-d8e45daf35cb/recording.webm?token=eyJraWQiOiI3YjNjMWRlOC04YjRiLTRjNGMtYTNmMS0xNGYyMjM5NDAzYjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJyZWNvcmRpbmdzL0RlY2VtYmVyIDIwMjYvYTZjNDE1YTUtYmEwNC00ODUwLTgyOTAtNTVlOWU1NmI5M2Q1L2dyYW1tYXJseS81YTE4ZGM3Ny05NTJlLTQ1ZTktYWMxYi1kOGU0NWRhZjM1Y2IvcmVjb3JkaW5nLndlYm0iLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2MTY4NzY5LCJleHAiOjE4Mjc3MDQ3Njl9.7ts7Lco5hrNF3ZT3NAOa9z1jpbO69ZfFZBVXfFzfmgA"
+      ],
+      "test_markers": [
+        {
+          "test_id": "045a7b63-36f9-4dc7-ad7c-08b636c82df2",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 17547
+        },
+        {
+          "test_id": "091a1ab7-0da2-480f-952a-896528e7bb2c",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 45030
+        },
+        {
+          "test_id": "0b432cd0-0644-4cc5-b4bd-78c0e5a0c44a",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 61396
+        },
+        {
+          "test_id": "0b5ca266-e16a-4fe3-b284-00179127c5ff",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 76546
+        },
+        {
+          "test_id": "108d9505-823a-4e84-a1a4-82eef55b8f7b",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 93746
+        },
+        {
+          "test_id": "41c75964-2ba4-4cad-abec-5c68b9c9568c",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 113662
+        },
+        {
+          "test_id": "44946dd5-8dcf-4e97-ad2a-8aa3d55e73b4",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 128162
+        },
+        {
+          "test_id": "498bad68-bfd2-4a13-985d-3ed8669c1018",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 140962
+        },
+        {
+          "test_id": "65cdbc34-37fc-40fd-a687-96246ac0888d",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 161878
+        },
+        {
+          "test_id": "6609cb7a-9c18-46f8-ade2-c40a8bb28244",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 178662
+        },
+        {
+          "test_id": "6a3910f3-6436-4468-b250-3b1a95cc82bb",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 202045
+        },
+        {
+          "test_id": "6c80395f-a9d7-4759-93ed-bc1009c44f24",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 218228
+        },
+        {
+          "test_id": "82ebf04a-b278-4113-838c-671783149f3d",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 233127
+        },
+        {
+          "test_id": "8c400bde-e98a-4536-b496-09ce558df1ed",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 252261
+        },
+        {
+          "test_id": "8dd72512-e39c-48ef-9da9-40b56b45d04e",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 268444
+        },
+        {
+          "test_id": "9c64ed28-e499-43eb-bc68-1c2efff097f1",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 283677
+        },
+        {
+          "test_id": "ab189804-e909-43d2-8006-228376c1dc63",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 301093
+        },
+        {
+          "test_id": "b35975b4-ba55-4af8-a1b0-fd96ad12595e",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 327509
+        },
+        {
+          "test_id": "b638cfec-1979-4968-b2fd-d0d97b79c099",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 341392
+        },
+        {
+          "test_id": "b709e677-9c66-4272-bc68-4e2d61affb87",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 356825
+        },
+        {
+          "test_id": "be22b35c-9edc-448e-94c5-56cc73fa2280",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 374225
+        },
+        {
+          "test_id": "cd9776db-3984-4ba1-8e85-80808e8a5bc7",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 392624
+        },
+        {
+          "test_id": "d398a975-0cd4-4c49-b697-18e66ad62114",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 407958
+        },
+        {
+          "test_id": "d4cd8ea8-5eb2-4eb3-9fdd-1b6f23909c92",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 425490
+        },
+        {
+          "test_id": "ddfc43de-8764-46c0-9522-39a47c46e582",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 452189
+        },
+        {
+          "test_id": "eda72a14-782f-4dd3-a8fe-150ef02eb00b",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 464956
+        },
+        {
+          "test_id": "f359b987-50ed-4745-9549-4b56708ad108",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 479872
+        },
+        {
+          "test_id": "f926458c-dae8-4734-bc73-343b4d2cb648",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 494771
+        },
+        {
+          "test_id": "fcb30ee0-5442-4230-9783-d9130ab2d75c",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 510672
+        }
+      ]
+    },
+    {
+      "id": "8752327a-75c4-4d02-86f2-5a77604f6759",
+      "humanizer_slug": "supwriter",
+      "started_at": "2026-12-01T19:40:32.257986+00:00",
+      "ended_at": "2026-12-01T19:52:01.597+00:00",
+      "total_duration_ms": 688369,
+      "segment_count": 1,
+      "segment_urls": [
+        "https://jdcvoktccshfzbydibaa.supabase.co/storage/v1/object/sign/recordings/December%202026/71185791-c8d8-49f1-9798-c32043485287/supwriter/8752327a-75c4-4d02-86f2-5a77604f6759/recording.webm?token=eyJraWQiOiI3YjNjMWRlOC04YjRiLTRjNGMtYTNmMS0xNGYyMjM5NDAzYjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJyZWNvcmRpbmdzL0RlY2VtYmVyIDIwMjYvNzExODU3OTEtYzhkOC00OWYxLTk3OTgtYzMyMDQzNDg1Mjg3L3N1cHdyaXRlci84NzUyMzI3YS03NWM0LTRkMDItODZmMi01YTc3NjA0ZjY3NTkvcmVjb3JkaW5nLndlYm0iLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2MTY4NzY5LCJleHAiOjE4Mjc3MDQ3Njl9.qE8nyoUL4CXSy4Lb4IWSt0jnDPLIN2HroVx4i6BY94g"
+      ],
+      "test_markers": [
+        {
+          "test_id": "05ad1975-244c-4299-b2d8-765bc0b64a25",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 36658
+        },
+        {
+          "test_id": "0ff7474a-6cf8-4d19-9dc6-149647e6f0a7",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 60975
+        },
+        {
+          "test_id": "1016ce1a-a436-41a5-829a-871d31b26441",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 84911
+        },
+        {
+          "test_id": "141b5f8c-627a-4f11-b871-ba35192893b0",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 104178
+        },
+        {
+          "test_id": "1cb2acb9-12c9-45a0-90f4-5470be43dcbb",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 131526
+        },
+        {
+          "test_id": "219302d1-9f77-4553-8df0-44bb0250aad4",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 153529
+        },
+        {
+          "test_id": "240b9b15-c900-4e93-8532-5e6b148792b8",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 173460
+        },
+        {
+          "test_id": "2534c7b0-da88-41ab-967e-a5c7cec83c21",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 192346
+        },
+        {
+          "test_id": "2b2650d6-4332-4561-9b4c-ee9b271b4fca",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 211643
+        },
+        {
+          "test_id": "379ff409-3536-4c64-ad89-4f0ecb3c9f7f",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 230495
+        },
+        {
+          "test_id": "38d411bd-1357-4468-804d-2b27073c6d94",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 248241
+        },
+        {
+          "test_id": "3a0d384c-7edd-401a-acef-405bd6d2c0d2",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 268460
+        },
+        {
+          "test_id": "45b85e1e-af32-46f4-b43c-2723e88d80c8",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 289808
+        },
+        {
+          "test_id": "5026b657-303b-45cf-b858-73bfaac76d79",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 307326
+        },
+        {
+          "test_id": "69384a31-57d4-4cfe-b795-f739617d573f",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 331160
+        },
+        {
+          "test_id": "7deb4bfd-cbd6-41c5-a0b9-2fc2563f9fd1",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 348560
+        },
+        {
+          "test_id": "7e6e6ac5-2b75-49fc-aa46-6b7ea43eed86",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 388376
+        },
+        {
+          "test_id": "81ad1e5d-d75a-416f-b223-d9d72f5d7325",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 425026
+        },
+        {
+          "test_id": "82e85bec-8b42-4911-8421-befa241ea012",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 442408
+        },
+        {
+          "test_id": "86c500d7-8fa6-4067-9042-40a5502c7fa8",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 485593
+        },
+        {
+          "test_id": "87730451-e8f5-44a4-a691-1861277ed919",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 522609
+        },
+        {
+          "test_id": "c2374089-9ba5-4b27-91df-eab63d98c3ab",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 537325
+        },
+        {
+          "test_id": "c5a27a26-0a96-4945-96b7-166701ddef4e",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 554159
+        },
+        {
+          "test_id": "c8586185-87f0-44c8-8c40-ce11f91676b1",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 572410
+        },
+        {
+          "test_id": "ce343264-9d74-46e0-9a99-dc7b6ac57444",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 587676
+        },
+        {
+          "test_id": "d69fe11b-3381-4676-83cd-4000ed89c656",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 600010
+        },
+        {
+          "test_id": "dc899138-c946-44ad-b266-f81f50a17ac0",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 615926
+        },
+        {
+          "test_id": "e5d1edde-83c2-4670-be15-77486831c2d4",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 632709
+        },
+        {
+          "test_id": "ebddfe22-c842-4ff8-8c79-2a15bc15757e",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 673009
+        },
+        {
+          "test_id": "eea75249-9c48-4209-b1a1-45bf69b1059d",
+          "humanizer_slug": "supwriter",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 687692
+        }
+      ]
+    },
+    {
+      "id": "2bac3e6b-48cb-4919-904c-a5be3a4ed6da",
+      "humanizer_slug": "humanize-ai-pro",
+      "started_at": "2026-12-01T19:43:01.750093+00:00",
+      "ended_at": "2026-12-01T19:51:54.871+00:00",
+      "total_duration_ms": 530159,
+      "segment_count": 1,
+      "segment_urls": [
+        "https://jdcvoktccshfzbydibaa.supabase.co/storage/v1/object/sign/recordings/December%202026/a6c415a5-ba04-4850-8290-55e9e56b93d5/humanize-ai-pro/2bac3e6b-48cb-4919-904c-a5be3a4ed6da/recording.webm?token=eyJraWQiOiI3YjNjMWRlOC04YjRiLTRjNGMtYTNmMS0xNGYyMjM5NDAzYjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJyZWNvcmRpbmdzL0RlY2VtYmVyIDIwMjYvYTZjNDE1YTUtYmEwNC00ODUwLTgyOTAtNTVlOWU1NmI5M2Q1L2h1bWFuaXplLWFpLXByby8yYmFjM2U2Yi00OGNiLTQ5MTktOTA0Yy1hNWJlM2E0ZWQ2ZGEvcmVjb3JkaW5nLndlYm0iLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2MTY4NzY5LCJleHAiOjE4Mjc3MDQ3Njl9.fGNaV8wmRhe4RAslNQdKpT9L0-m6zjfirQajC8pUAtc"
+      ],
+      "test_markers": [
+        {
+          "test_id": "01a3b612-6012-496d-bccc-99c9756fd32d",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 18800
+        },
+        {
+          "test_id": "0effd08a-067e-4bd8-b062-c14d6d800d31",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 41716
+        },
+        {
+          "test_id": "1764488f-bbc3-437c-9735-6fa50d0e6b34",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 56716
+        },
+        {
+          "test_id": "35984c17-321e-412a-b460-6db6c26e0fe3",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 73399
+        },
+        {
+          "test_id": "36a272b1-d22a-46a2-9ed1-77a2e956be50",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 91731
+        },
+        {
+          "test_id": "3d826d58-fcd1-4bac-bdad-23ac01a67343",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 106764
+        },
+        {
+          "test_id": "43904120-7707-4c43-8dfa-74e6039c35bd",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 124764
+        },
+        {
+          "test_id": "44fe4671-e983-45aa-bfd3-3746f427d754",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 143030
+        },
+        {
+          "test_id": "512d11a0-f0b4-4665-903f-8a8bc2d159c1",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 158480
+        },
+        {
+          "test_id": "59b548e4-fd79-49ed-a65d-fa99543c343b",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 176229
+        },
+        {
+          "test_id": "5ad8f014-4086-4f79-8139-b5cee20d4a7d",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 194997
+        },
+        {
+          "test_id": "6cbe4312-96db-46d5-a9bb-942ebf211f38",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 210696
+        },
+        {
+          "test_id": "6d269360-816e-480e-9ef8-aa27ff62ce9f",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 227995
+        },
+        {
+          "test_id": "7492dc79-0f0b-4151-9fbc-1306c7f994f0",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 247861
+        },
+        {
+          "test_id": "7c9f87ae-7d5e-43eb-ac4b-eb2d6216abbd",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 265128
+        },
+        {
+          "test_id": "8076f019-5ac0-4bdc-b6f4-2a6b581eca9a",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 285010
+        },
+        {
+          "test_id": "91d8c6e7-8338-43cf-82d3-87ebacebe38e",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 304160
+        },
+        {
+          "test_id": "91e967b1-fb61-4085-9550-dfe269077d8a",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 323427
+        },
+        {
+          "test_id": "9289aab3-6446-4534-96aa-07a50f374b76",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 341126
+        },
+        {
+          "test_id": "96c45a19-f6b7-4467-bad5-d3af0a7eecbc",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 360159
+        },
+        {
+          "test_id": "acbf429e-2e32-4bb4-ad3e-9c14dc9b3531",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 377375
+        },
+        {
+          "test_id": "ad613846-f493-481d-b90b-4f0b151cdec8",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 392224
+        },
+        {
+          "test_id": "ae9b9468-62a7-4414-864f-ece48675157f",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 407824
+        },
+        {
+          "test_id": "b2be6015-2e11-4823-87a5-a704e7fe2f5e",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 427590
+        },
+        {
+          "test_id": "ba4465ee-4235-4471-97f5-1b9012685ebe",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 444691
+        },
+        {
+          "test_id": "c6e3b6dc-7570-43d0-8d36-365e46c339a9",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 458573
+        },
+        {
+          "test_id": "cfe4bd3d-3c1d-4fa3-9283-4e41b73c38f3",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 474672
+        },
+        {
+          "test_id": "da18eee4-f6a8-4052-8403-f02617587a9d",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 495572
+        },
+        {
+          "test_id": "defad122-b05e-4610-b6d7-83433106c926",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 512239
+        },
+        {
+          "test_id": "ea402f39-925c-4950-833c-62fc3e63e295",
+          "humanizer_slug": "humanize-ai-pro",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 529571
+        }
+      ]
+    },
+    {
+      "id": "1a24a35b-3ac2-4929-98f0-b80a2636adb4",
+      "humanizer_slug": "phrasly",
+      "started_at": "2026-12-01T19:45:57.041368+00:00",
+      "ended_at": "2026-12-01T20:04:11.937+00:00",
+      "total_duration_ms": 1094443,
+      "segment_count": 1,
+      "segment_urls": [
+        "https://jdcvoktccshfzbydibaa.supabase.co/storage/v1/object/sign/recordings/December%202026/557d66b8-9a0a-4a65-be18-a3a76bd3fcf4/phrasly/1a24a35b-3ac2-4929-98f0-b80a2636adb4/recording.webm?token=eyJraWQiOiI3YjNjMWRlOC04YjRiLTRjNGMtYTNmMS0xNGYyMjM5NDAzYjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJyZWNvcmRpbmdzL0RlY2VtYmVyIDIwMjYvNTU3ZDY2YjgtOWEwYS00YTY1LWJlMTgtYTNhNzZiZDNmY2Y0L3BocmFzbHkvMWEyNGEzNWItM2FjMi00OTI5LTk4ZjAtYjgwYTI2MzZhZGI0L3JlY29yZGluZy53ZWJtIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjE2ODc2OSwiZXhwIjoxODI3NzA0NzY5fQ.EuM-BOt8yvlsenWvZokgBBNmJrzpLHHdal9msA1632Y"
+      ],
+      "test_markers": [
+        {
+          "test_id": "00670cad-8f99-4903-b7ff-ba604db7567e",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 76400
+        },
+        {
+          "test_id": "01700b51-3f10-4d55-9c85-5e0a0382d018",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 121598
+        },
+        {
+          "test_id": "0aafb366-c7b0-4bc7-9f93-769571db5f4f",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 153872
+        },
+        {
+          "test_id": "1dd6e499-3433-49cb-a8c4-b02c20cf2b98",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 181430
+        },
+        {
+          "test_id": "208da16a-ae8d-45b0-96d0-86f8dc1fec89",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 217591
+        },
+        {
+          "test_id": "253b4ae2-3504-4f8b-8ef2-5eb117cf1327",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 257123
+        },
+        {
+          "test_id": "35b86ca5-f086-44d6-95ae-d55f457b48da",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 289986
+        },
+        {
+          "test_id": "3c16a0f5-f4a9-47a4-95d9-92f849d8285c",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 329232
+        },
+        {
+          "test_id": "455a3c48-afef-4ba0-8f3e-8ac2d5034389",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 359470
+        },
+        {
+          "test_id": "46db4435-f974-4a9b-a44f-52e2af313815",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 392678
+        },
+        {
+          "test_id": "56fc6e78-0f03-4697-a65b-3743b9142dc6",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 457501
+        },
+        {
+          "test_id": "72369b90-8931-4fcc-b53b-f08272dc325a",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 480709
+        },
+        {
+          "test_id": "752f528f-80d8-48ae-bc0b-1b7d287dad36",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 510633
+        },
+        {
+          "test_id": "7b4cbb58-4a99-4b2b-96fd-3b72b5803358",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 541954
+        },
+        {
+          "test_id": "817364b3-5a3c-4b71-9518-0165007e30a6",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 567120
+        },
+        {
+          "test_id": "85e3f0cc-6b0d-42e9-bffe-8d8ac93eb338",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 598566
+        },
+        {
+          "test_id": "890f229f-e4e2-4fe3-8ff9-a98d173ecfbb",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 628999
+        },
+        {
+          "test_id": "8a7f1d63-778f-47b5-867f-dff7dd50958c",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 662223
+        },
+        {
+          "test_id": "9a4b7ba2-a95f-436a-8a58-5c2a82f15da2",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 687565
+        },
+        {
+          "test_id": "9b553e0a-b2bf-4d6f-951c-ac9d00ad1a8a",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 713831
+        },
+        {
+          "test_id": "9bb4e495-fdf8-44c8-bd0c-6eaf0c3299cd",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 740822
+        },
+        {
+          "test_id": "abd82f28-b1a6-46b4-be22-f2a25df29692",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 766340
+        },
+        {
+          "test_id": "acd5f538-287e-4420-bb9f-04684a652dfa",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 793868
+        },
+        {
+          "test_id": "b063933c-e874-4e71-997d-8e789441860d",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 816148
+        },
+        {
+          "test_id": "b58a8d00-2f3b-45bc-a41c-dfe3de5391ec",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 863004
+        },
+        {
+          "test_id": "c0503248-bba2-4014-8e2d-37acfcf9fb51",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 895878
+        },
+        {
+          "test_id": "cbb9404a-df16-43e0-a5f5-298d73a17761",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 930253
+        },
+        {
+          "test_id": "e4e516f1-1f83-4827-8cc4-f63fa543638c",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 978677
+        },
+        {
+          "test_id": "ebc00983-c74f-45af-898d-15f0a187d297",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 1014354
+        },
+        {
+          "test_id": "ebfb442d-7e93-408d-8323-8720c64ec2dc",
+          "humanizer_slug": "phrasly",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 1093824
+        }
+      ]
+    },
+    {
+      "id": "464c76e9-b618-44d8-9541-ceeee04c261b",
+      "humanizer_slug": "super-humanizer",
+      "started_at": "2026-12-01T19:53:31.829471+00:00",
+      "ended_at": "2026-12-01T20:05:24.768+00:00",
+      "total_duration_ms": 711609,
+      "segment_count": 1,
+      "segment_urls": [
+        "https://jdcvoktccshfzbydibaa.supabase.co/storage/v1/object/sign/recordings/December%202026/a6c415a5-ba04-4850-8290-55e9e56b93d5/super-humanizer/464c76e9-b618-44d8-9541-ceeee04c261b/recording.webm?token=eyJraWQiOiI3YjNjMWRlOC04YjRiLTRjNGMtYTNmMS0xNGYyMjM5NDAzYjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJyZWNvcmRpbmdzL0RlY2VtYmVyIDIwMjYvYTZjNDE1YTUtYmEwNC00ODUwLTgyOTAtNTVlOWU1NmI5M2Q1L3N1cGVyLWh1bWFuaXplci80NjRjNzZlOS1iNjE4LTQ0ZDgtOTU0MS1jZWVlZTA0YzI2MWIvcmVjb3JkaW5nLndlYm0iLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2MTY4NzcwLCJleHAiOjE4Mjc3MDQ3NzB9.iWJStXkm7p4iG4xWG7qwaOTPJWSbjJoJrtLA1UOLSw8"
+      ],
+      "test_markers": [
+        {
+          "test_id": "0275f21f-f149-4407-97e6-c455f1974a86",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 28058
+        },
+        {
+          "test_id": "181d9af7-d5d0-4958-9f2b-8a5f23b31a64",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 44891
+        },
+        {
+          "test_id": "19ffd549-e8d6-452e-90b7-f5dfc4f6cfe9",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 63524
+        },
+        {
+          "test_id": "1b98639e-a736-4511-8325-3b93a88827ab",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 88140
+        },
+        {
+          "test_id": "20a687ed-2ba4-434c-837a-8d23677064d0",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 109973
+        },
+        {
+          "test_id": "2a37c240-692c-4692-92c3-09badc9db116",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 129939
+        },
+        {
+          "test_id": "2aab6dc1-0715-4068-b27e-7ffaede77f94",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 153256
+        },
+        {
+          "test_id": "2f6ada9c-c11d-4b9b-a2a5-195404b8ba4b",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 171605
+        },
+        {
+          "test_id": "4b361f95-6c91-4c58-a6c8-faccb894bce7",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 195321
+        },
+        {
+          "test_id": "59d1a73c-d890-40c7-8f93-c949d13adf6d",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 218037
+        },
+        {
+          "test_id": "61774ba5-5724-4073-bf57-80fcc00c0d09",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 241320
+        },
+        {
+          "test_id": "626d4d1b-7083-4467-b94c-8eeab7d4d470",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 261586
+        },
+        {
+          "test_id": "649203fb-eb47-4daa-9b30-5150dc287d30",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 286368
+        },
+        {
+          "test_id": "659277a2-05e6-49b7-9511-f90bc9a44e89",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 312835
+        },
+        {
+          "test_id": "670080e2-1997-44f6-8cc5-c417ce30b298",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 334784
+        },
+        {
+          "test_id": "6a40b06e-194c-45ed-955d-1ba907759d73",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 369367
+        },
+        {
+          "test_id": "7606436b-330a-4eb1-bc00-36344999937f",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 396649
+        },
+        {
+          "test_id": "79cda1fc-f736-4152-9d43-f2a8d692a866",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 418132
+        },
+        {
+          "test_id": "7bc08054-3f21-47f0-90d7-4199e9e72d61",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 440782
+        },
+        {
+          "test_id": "7e90d603-3549-4245-bea3-b5ac04b4f8cf",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 459265
+        },
+        {
+          "test_id": "85fd8036-7614-44d3-b957-c7921d03d99b",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 484231
+        },
+        {
+          "test_id": "93832086-8775-4865-8f92-782282a89183",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 510180
+        },
+        {
+          "test_id": "9b93afe8-bfaf-457b-b056-f36ac475d93e",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 551662
+        },
+        {
+          "test_id": "9e9daa7d-67e1-43fb-bc73-1ea82bb96686",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 579212
+        },
+        {
+          "test_id": "a0f52b5b-8188-484e-abdc-87cc6b89aff2",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 599711
+        },
+        {
+          "test_id": "c4ced198-dba0-4104-953b-60b32f7d5bf0",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 619944
+        },
+        {
+          "test_id": "cea436bd-3b41-496a-9ecc-5eb113f48c02",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 641994
+        },
+        {
+          "test_id": "ddb648a2-634d-4f64-a8c7-69043be36abf",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 665660
+        },
+        {
+          "test_id": "e053ed2f-3fd5-4738-ab4a-329a4fcf43bf",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 686059
+        },
+        {
+          "test_id": "f920d1f6-4572-4e32-acae-3daf682c0ba2",
+          "humanizer_slug": "super-humanizer",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 710892
+        }
+      ]
+    },
+    {
+      "id": "d2d5b847-f83b-41e1-a8ea-a486a048b5d7",
+      "humanizer_slug": "writehuman",
+      "started_at": "2026-12-01T20:44:04.934887+00:00",
+      "ended_at": "2026-12-01T20:51:26.676+00:00",
+      "total_duration_ms": 440289,
+      "segment_count": 1,
+      "segment_urls": [
+        "https://jdcvoktccshfzbydibaa.supabase.co/storage/v1/object/sign/recordings/December%202026/3a288ff1-7dbf-4fec-9b69-310f940b6d58/writehuman/d2d5b847-f83b-41e1-a8ea-a486a048b5d7/recording.webm?token=eyJraWQiOiI3YjNjMWRlOC04YjRiLTRjNGMtYTNmMS0xNGYyMjM5NDAzYjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJyZWNvcmRpbmdzL0RlY2VtYmVyIDIwMjYvM2EyODhmZjEtN2RiZi00ZmVjLTliNjktMzEwZjk0MGI2ZDU4L3dyaXRlaHVtYW4vZDJkNWI4NDctZjgzYi00MWUxLWE4ZWEtYTQ4NmEwNDhiNWQ3L3JlY29yZGluZy53ZWJtIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjE2ODc3MCwiZXhwIjoxODI3NzA0NzcwfQ.JQfpoOmUi97seI9a-YPFfZQixwXJJEFx2UZ8_JytltU"
+      ],
+      "test_markers": [
+        {
+          "test_id": "04361203-12e9-4bca-b661-174e53a6f722",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 16411
+        },
+        {
+          "test_id": "0cb2b27e-1f4a-44ae-9c43-8b2b9e1cc07e",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 31845
+        },
+        {
+          "test_id": "1332759c-391a-4508-b420-dffcf5267426",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 49079
+        },
+        {
+          "test_id": "164946e1-dedd-4d26-a568-d293772417fb",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 64013
+        },
+        {
+          "test_id": "22265b47-157b-47c9-98e3-791c60736585",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 77364
+        },
+        {
+          "test_id": "2c0d3f0c-f190-4f0a-aba3-7235065cbd2d",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 98332
+        },
+        {
+          "test_id": "51faf6f5-b295-4e8e-9453-b1673e2bd04e",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 113767
+        },
+        {
+          "test_id": "559f8396-0459-4324-a520-1808e7c1af82",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 128951
+        },
+        {
+          "test_id": "655bf106-b1f0-4347-9beb-c7c105178fbc",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 145269
+        },
+        {
+          "test_id": "6a6cbd87-2459-4262-a921-45a60f074cf2",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 160953
+        },
+        {
+          "test_id": "6ddb4cac-845c-4e70-8182-04e4affbebf6",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 175787
+        },
+        {
+          "test_id": "73bf886c-19ea-4455-8f67-472edefdf452",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 189205
+        },
+        {
+          "test_id": "791a0a03-287d-40de-a499-15a7e4968feb",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 202972
+        },
+        {
+          "test_id": "8737e3fa-3390-4580-98c9-8a4d95a3374e",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "news_article",
+          "category": "news_article",
+          "offset_ms": 216057
+        },
+        {
+          "test_id": "8ae3d08a-7d9c-4184-bd73-e48c36eb094f",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 229374
+        },
+        {
+          "test_id": "92f440d7-5653-463c-add1-4cab7e8f7de5",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 242475
+        },
+        {
+          "test_id": "9c1ca92b-af8e-42a3-950f-83edbd5923dd",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "howto_blog",
+          "category": "blog_post",
+          "offset_ms": 261343
+        },
+        {
+          "test_id": "9c89f7fb-4b0a-43a5-9cbf-8f30c02685ff",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 273944
+        },
+        {
+          "test_id": "a39fd7a4-b216-4b69-9293-841831e466e3",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "listicle_blog",
+          "category": "blog_post",
+          "offset_ms": 288895
+        },
+        {
+          "test_id": "ae6430af-77f5-441c-866a-e0fcbf7fb2b3",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 301412
+        },
+        {
+          "test_id": "b15e0e5b-3059-4f8a-b099-77bbce145bbd",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 318430
+        },
+        {
+          "test_id": "b17f0e67-6c46-4c53-8100-0a9fb735a3c5",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "discussion_post",
+          "category": "discussion_board",
+          "offset_ms": 330031
+        },
+        {
+          "test_id": "b93bb88d-332e-4ec1-ab1c-ed6b0082ad77",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 344581
+        },
+        {
+          "test_id": "be5e79ec-5ba6-4ad2-9ba0-d48f6c056fd1",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 356216
+        },
+        {
+          "test_id": "bfe16e41-f4bd-473d-a36e-3ce37258d8f4",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "landing_copy",
+          "category": "marketing_copy",
+          "offset_ms": 367516
+        },
+        {
+          "test_id": "e4e1f20b-bc71-419c-9004-dbac874b9c64",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 381101
+        },
+        {
+          "test_id": "e94408b9-38ee-4839-9109-6d4c36f953cd",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "lit_review",
+          "category": "academic_essay",
+          "offset_ms": 395785
+        },
+        {
+          "test_id": "ea71d7b5-6f4b-4223-a9b1-2a7a449cfc34",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "product_desc",
+          "category": "marketing_copy",
+          "offset_ms": 410752
+        },
+        {
+          "test_id": "f5c23d22-44c7-4e06-a8e6-df539f8c9cd3",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "cover_letter",
+          "category": "application_essay",
+          "offset_ms": 422953
+        },
+        {
+          "test_id": "fdfe296a-6c19-4f35-bc76-0998ce8e854f",
+          "humanizer_slug": "writehuman",
+          "prompt_slug": "argumentative_essay",
+          "category": "academic_essay",
+          "offset_ms": 439705
+        }
+      ]
+    },
+    {
+      "id": "861f605b-5539-4f0b-aa9a-f8448d30cf71",
+      "humanizer_slug": "grammarly",
+      "started_at": "2026-12-01T20:55:15.344173+00:00",
+      "ended_at": "2026-12-01T20:58:56.472+00:00",
+      "total_duration_ms": 0,
+      "segment_count": 0,
+      "segment_urls": [],
+      "test_markers": []
+    },
+    {
+      "id": "9e6b6dac-1b73-48d8-b5c9-493791463a47",
+      "humanizer_slug": "grammarly",
+      "started_at": "2026-12-01T20:59:20.640354+00:00",
+      "ended_at": "2026-12-01T20:59:44.859+00:00",
+      "total_duration_ms": 23122,
+      "segment_count": 1,
+      "segment_urls": [
+        "https://jdcvoktccshfzbydibaa.supabase.co/storage/v1/object/sign/recordings/December%202026/a6c415a5-ba04-4850-8290-55e9e56b93d5/grammarly/9e6b6dac-1b73-48d8-b5c9-493791463a47/recording.webm?token=eyJraWQiOiI3YjNjMWRlOC04YjRiLTRjNGMtYTNmMS0xNGYyMjM5NDAzYjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJyZWNvcmRpbmdzL0RlY2VtYmVyIDIwMjYvYTZjNDE1YTUtYmEwNC00ODUwLTgyOTAtNTVlOWU1NmI5M2Q1L2dyYW1tYXJseS85ZTZiNmRhYy0xYjczLTQ4ZDgtYjVjOS00OTM3OTE0NjNhNDcvcmVjb3JkaW5nLndlYm0iLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2MTY4NzcwLCJleHAiOjE4Mjc3MDQ3NzB9.SDiZu7o4edCzxNEvYbOeGSvboUclxUYgSbHy9vYrfxA"
+      ],
+      "test_markers": [
+        {
+          "test_id": "d8bd44e4-70d2-4000-b1b7-fc9551f2f685",
+          "humanizer_slug": "grammarly",
+          "prompt_slug": "personal_statement",
+          "category": "application_essay",
+          "offset_ms": 22543
+        }
+      ]
+    }
+  ],
+  "humanizers": [
+    {
+      "slug": "writehuman",
+      "rank": 1,
+      "rank_change": 0,
+      "last_tested_at": "2026-12-01T20:51:24.948+00:00",
+      "scores": {
+        "composite": 66.72,
+        "bypass_rate": 0.7185,
+        "meaning_preservation": 0.6023,
+        "readability": 0.597,
+        "consistency_across_categories": 0.9712
+      },
+      "score_intervals": {
+        "bypass_rate_ci_95": [
+          0.6784,
+          0.7562
+        ],
+        "meaning_preservation_ci_95": [
+          0.5578,
+          0.6443
+        ]
+      },
+      "penalties_applied": [
+        {
+          "code": "severe_meaning_drift",
+          "count": 2,
+          "score_delta": -2
+        }
+      ],
+      "confidence": "medium",
+      "detector_breakdown": {
+        "gptzero": 0.8817,
+        "pangram": 0.7779,
+        "winston": 0.9999,
+        "zerogpt": 0.0329,
+        "copyleaks": 1,
+        "originality": 0.6187
+      },
+      "category_breakdown": {
+        "blog_post": 0.724,
+        "news_article": 0.7319,
+        "academic_essay": 0.7115,
+        "marketing_copy": 0.6945,
+        "discussion_board": 0.7769,
+        "application_essay": 0.7081
+      },
+      "plan_tier_used": "Basic",
+      "settings_used": null,
+      "sample_count": 30,
+      "successful_test_count": 30,
+      "flagged_test_count": 0
+    },
+    {
+      "slug": "stealthgpt",
+      "rank": 2,
+      "rank_change": 0,
+      "last_tested_at": "2026-12-01T19:45:48.195+00:00",
+      "scores": {
+        "composite": 63,
+        "bypass_rate": 0.5498,
+        "meaning_preservation": 0.6816,
+        "readability": 0.7933,
+        "consistency_across_categories": 0.8405
+      },
+      "score_intervals": {
+        "bypass_rate_ci_95": [
+          0.4696,
+          0.6256
+        ],
+        "meaning_preservation_ci_95": [
+          0.6321,
+          0.7232
+        ]
+      },
+      "penalties_applied": [
+        {
+          "code": "severe_meaning_drift",
+          "count": 1,
+          "score_delta": -1
+        },
+        {
+          "code": "length_inflation",
+          "count": 2,
+          "score_delta": -2
+        }
+      ],
+      "confidence": "medium",
+      "detector_breakdown": {
+        "gptzero": 0.3737,
+        "pangram": 0.7929,
+        "winston": 0.8643,
+        "zerogpt": 0.0065,
+        "copyleaks": 0.9,
+        "originality": 0.3617
+      },
+      "category_breakdown": {
+        "blog_post": 0.7171,
+        "news_article": 0.5204,
+        "academic_essay": 0.6945,
+        "marketing_copy": 0.5181,
+        "discussion_board": 0.5703,
+        "application_essay": 0.2742
+      },
+      "plan_tier_used": "Essential",
+      "settings_used": null,
+      "sample_count": 30,
+      "successful_test_count": 30,
+      "flagged_test_count": 0
+    },
+    {
+      "slug": "phrasly",
+      "rank": 3,
+      "rank_change": 2,
+      "last_tested_at": "2026-12-01T20:04:11.169+00:00",
+      "scores": {
+        "composite": 61.78,
+        "bypass_rate": 0.8549,
+        "meaning_preservation": 0.4652,
+        "readability": 0.7663,
+        "consistency_across_categories": 0.9731
+      },
+      "score_intervals": {
+        "bypass_rate_ci_95": [
+          0.8287,
+          0.8815
+        ],
+        "meaning_preservation_ci_95": [
+          0.4091,
+          0.5186
+        ]
+      },
+      "penalties_applied": [
+        {
+          "code": "severe_meaning_drift",
+          "count": 10,
+          "score_delta": -10
+        },
+        {
+          "code": "length_inflation",
+          "count": 1,
+          "score_delta": -1
+        }
+      ],
+      "confidence": "medium",
+      "detector_breakdown": {
+        "gptzero": 0.994,
+        "pangram": 1,
+        "winston": 1,
+        "zerogpt": 0.2406,
+        "copyleaks": 1,
+        "originality": 0.8947
+      },
+      "category_breakdown": {
+        "blog_post": 0.8392,
+        "news_article": 0.8466,
+        "academic_essay": 0.8983,
+        "marketing_copy": 0.8351,
+        "discussion_board": 0.8239,
+        "application_essay": 0.8666
+      },
+      "plan_tier_used": null,
+      "settings_used": null,
+      "sample_count": 30,
+      "successful_test_count": 30,
+      "flagged_test_count": 0
+    },
+    {
+      "slug": "ryne",
+      "rank": 4,
+      "rank_change": 4,
+      "last_tested_at": "2026-12-01T19:04:10.468+00:00",
+      "scores": {
+        "composite": 61.12,
+        "bypass_rate": 0.8608,
+        "meaning_preservation": 0.4305,
+        "readability": 0.654,
+        "consistency_across_categories": 0.9727
+      },
+      "score_intervals": {
+        "bypass_rate_ci_95": [
+          0.8321,
+          0.889
+        ],
+        "meaning_preservation_ci_95": [
+          0.3662,
+          0.4953
+        ]
+      },
+      "penalties_applied": [
+        {
+          "code": "severe_meaning_drift",
+          "count": 9,
+          "score_delta": -9
+        }
+      ],
+      "confidence": "medium",
+      "detector_breakdown": {
+        "gptzero": 0.9595,
+        "pangram": 1,
+        "winston": 0.9999,
+        "zerogpt": 0.3088,
+        "copyleaks": 1,
+        "originality": 0.8967
+      },
+      "category_breakdown": {
+        "blog_post": 0.847,
+        "news_article": 0.8482,
+        "academic_essay": 0.8642,
+        "marketing_copy": 0.85,
+        "discussion_board": 0.825,
+        "application_essay": 0.9062
+      },
+      "plan_tier_used": "Sapphire",
+      "settings_used": {
+        "mode": "Aggressive",
+        "tone": "default",
+        "purpose": "default",
+        "beast_mode": "on",
+        "writing_dna": "off",
+        "advanced_settings": "default"
+      },
+      "sample_count": 30,
+      "successful_test_count": 30,
+      "flagged_test_count": 0
+    },
+    {
+      "slug": "super-humanizer",
+      "rank": 5,
+      "rank_change": 6,
+      "last_tested_at": "2026-12-01T20:05:23.104+00:00",
+      "scores": {
+        "composite": 60.4,
+        "bypass_rate": 0.398,
+        "meaning_preservation": 0.7436,
+        "readability": 0.642,
+        "consistency_across_categories": 0.9614
+      },
+      "score_intervals": {
+        "bypass_rate_ci_95": [
+          0.3437,
+          0.457
+        ],
+        "meaning_preservation_ci_95": [
+          0.7057,
+          0.7833
+        ]
+      },
+      "penalties_applied": [],
+      "confidence": "medium",
+      "detector_breakdown": {
+        "gptzero": 0.2775,
+        "pangram": 0.1289,
+        "winston": 0.8401,
+        "zerogpt": 0.0512,
+        "copyleaks": 0.9411,
+        "originality": 0.1493
+      },
+      "category_breakdown": {
+        "blog_post": 0.3647,
+        "news_article": 0.3932,
+        "academic_essay": 0.4176,
+        "marketing_copy": 0.4548,
+        "discussion_board": 0.3471,
+        "application_essay": 0.3828
+      },
+      "plan_tier_used": "Basic",
+      "settings_used": null,
+      "sample_count": 30,
+      "successful_test_count": 30,
+      "flagged_test_count": 0
+    },
+    {
+      "slug": "humanize-ai-pro",
+      "rank": 6,
+      "rank_change": -2,
+      "last_tested_at": "2026-12-01T19:51:51.621+00:00",
+      "scores": {
+        "composite": 58.79,
+        "bypass_rate": 0.3946,
+        "meaning_preservation": 0.7324,
+        "readability": 0.582,
+        "consistency_across_categories": 0.9472
+      },
+      "score_intervals": {
+        "bypass_rate_ci_95": [
+          0.3577,
+          0.4337
+        ],
+        "meaning_preservation_ci_95": [
+          0.6866,
+          0.7708
+        ]
+      },
+      "penalties_applied": [],
+      "confidence": "medium",
+      "detector_breakdown": {
+        "gptzero": 0.0516,
+        "pangram": 0.0831,
+        "winston": 0.9591,
+        "zerogpt": 0,
+        "copyleaks": 0.952,
+        "originality": 0.3217
+      },
+      "category_breakdown": {
+        "blog_post": 0.3657,
+        "news_article": 0.3503,
+        "academic_essay": 0.415,
+        "marketing_copy": 0.417,
+        "discussion_board": 0.4886,
+        "application_essay": 0.3558
+      },
+      "plan_tier_used": "Lite",
+      "settings_used": null,
+      "sample_count": 30,
+      "successful_test_count": 30,
+      "flagged_test_count": 0
+    },
+    {
+      "slug": "unaimytext",
+      "rank": 7,
+      "rank_change": null,
+      "last_tested_at": "2026-12-01T19:39:39.886+00:00",
+      "scores": {
+        "composite": 58.49,
+        "bypass_rate": 0.3558,
+        "meaning_preservation": 0.7761,
+        "readability": 0.566,
+        "consistency_across_categories": 0.9655
+      },
+      "score_intervals": {
+        "bypass_rate_ci_95": [
+          0.3136,
+          0.3958
+        ],
+        "meaning_preservation_ci_95": [
+          0.7435,
+          0.8041
+        ]
+      },
+      "penalties_applied": [],
+      "confidence": "medium",
+      "detector_breakdown": {
+        "gptzero": 0.1778,
+        "pangram": 0.0333,
+        "winston": 0.9413,
+        "zerogpt": 0.0058,
+        "copyleaks": 0.8627,
+        "originality": 0.114
+      },
+      "category_breakdown": {
+        "blog_post": 0.355,
+        "news_article": 0.3429,
+        "academic_essay": 0.3718,
+        "marketing_copy": 0.3036,
+        "discussion_board": 0.4061,
+        "application_essay": 0.3742
+      },
+      "plan_tier_used": null,
+      "settings_used": null,
+      "sample_count": 30,
+      "successful_test_count": 30,
+      "flagged_test_count": 0
+    },
+    {
+      "slug": "undetectable",
+      "rank": 8,
+      "rank_change": -2,
+      "last_tested_at": "2026-12-01T19:26:00.17+00:00",
+      "scores": {
+        "composite": 57.34,
+        "bypass_rate": 0.409,
+        "meaning_preservation": 0.7934,
+        "readability": 0.635,
+        "consistency_across_categories": 0.9612
+      },
+      "score_intervals": {
+        "bypass_rate_ci_95": [
+          0.3762,
+          0.4456
+        ],
+        "meaning_preservation_ci_95": [
+          0.7539,
+          0.8267
+        ]
+      },
+      "penalties_applied": [
+        {
+          "code": "length_inflation",
+          "count": 5,
+          "score_delta": -5
+        }
+      ],
+      "confidence": "medium",
+      "detector_breakdown": {
+        "gptzero": 0.2748,
+        "pangram": 0.0447,
+        "winston": 0.9921,
+        "zerogpt": 0.0139,
+        "copyleaks": 0.9667,
+        "originality": 0.162
+      },
+      "category_breakdown": {
+        "blog_post": 0.4325,
+        "news_article": 0.387,
+        "academic_essay": 0.3843,
+        "marketing_copy": 0.4004,
+        "discussion_board": 0.4841,
+        "application_essay": 0.3924
+      },
+      "plan_tier_used": "20K words/month",
+      "settings_used": null,
+      "sample_count": 30,
+      "successful_test_count": 30,
+      "flagged_test_count": 0
+    },
+    {
+      "slug": "grammarly",
+      "rank": 9,
+      "rank_change": 3,
+      "last_tested_at": "2026-12-01T20:59:43.63+00:00",
+      "scores": {
+        "composite": 57.17,
+        "bypass_rate": 0.2606,
+        "meaning_preservation": 0.8569,
+        "readability": 0.7197,
+        "consistency_across_categories": 0.9286
+      },
+      "score_intervals": {
+        "bypass_rate_ci_95": [
+          0.222,
+          0.298
+        ],
+        "meaning_preservation_ci_95": [
+          0.8256,
+          0.8841
+        ]
+      },
+      "penalties_applied": [
+        {
+          "code": "length_inflation",
+          "count": 2,
+          "score_delta": -2
+        }
+      ],
+      "confidence": "medium",
+      "detector_breakdown": {
+        "gptzero": 0,
+        "pangram": 0,
+        "winston": 0.7735,
+        "zerogpt": 0,
+        "copyleaks": 0.7185,
+        "originality": 0.0717
+      },
+      "category_breakdown": {
+        "blog_post": 0.1524,
+        "news_article": 0.2012,
+        "academic_essay": 0.3279,
+        "marketing_copy": 0.2478,
+        "discussion_board": 0.2923,
+        "application_essay": 0.3283
+      },
+      "plan_tier_used": "Pro",
+      "settings_used": null,
+      "sample_count": 30,
+      "successful_test_count": 30,
+      "flagged_test_count": 0
+    },
+    {
+      "slug": "rephrasy",
+      "rank": 10,
+      "rank_change": 6,
+      "last_tested_at": "2026-12-01T19:26:41.275+00:00",
+      "scores": {
+        "composite": 55.3,
+        "bypass_rate": 0.6652,
+        "meaning_preservation": 0.4859,
+        "readability": 0.6947,
+        "consistency_across_categories": 0.9696
+      },
+      "score_intervals": {
+        "bypass_rate_ci_95": [
+          0.6177,
+          0.7136
+        ],
+        "meaning_preservation_ci_95": [
+          0.4248,
+          0.5468
+        ]
+      },
+      "penalties_applied": [
+        {
+          "code": "severe_meaning_drift",
+          "count": 9,
+          "score_delta": -9
+        }
+      ],
+      "confidence": "medium",
+      "detector_breakdown": {
+        "gptzero": 0.7036,
+        "pangram": 0.814,
+        "winston": 0.9983,
+        "zerogpt": 0.0463,
+        "copyleaks": 1,
+        "originality": 0.429
+      },
+      "category_breakdown": {
+        "blog_post": 0.6426,
+        "news_article": 0.6428,
+        "academic_essay": 0.65,
+        "marketing_copy": 0.673,
+        "discussion_board": 0.7218,
+        "application_essay": 0.6782
+      },
+      "plan_tier_used": "Growth",
+      "settings_used": {
+        "model": "Superstealth",
+        "custom_writing_style": "none"
+      },
+      "sample_count": 30,
+      "successful_test_count": 30,
+      "flagged_test_count": 0
+    },
+    {
+      "slug": "stealth-writer",
+      "rank": 11,
+      "rank_change": -4,
+      "last_tested_at": "2026-12-01T19:01:25.801+00:00",
+      "scores": {
+        "composite": 53.57,
+        "bypass_rate": 0.3593,
+        "meaning_preservation": 0.722,
+        "readability": 0.4137,
+        "consistency_across_categories": 0.9758
+      },
+      "score_intervals": {
+        "bypass_rate_ci_95": [
+          0.347,
+          0.3751
+        ],
+        "meaning_preservation_ci_95": [
+          0.6837,
+          0.7624
+        ]
+      },
+      "penalties_applied": [
+        {
+          "code": "severe_meaning_drift",
+          "count": 1,
+          "score_delta": -1
+        }
+      ],
+      "confidence": "medium",
+      "detector_breakdown": {
+        "gptzero": 0.0919,
+        "pangram": 0,
+        "winston": 0.9971,
+        "zerogpt": 0,
+        "copyleaks": 1,
+        "originality": 0.0667
+      },
+      "category_breakdown": {
+        "blog_post": 0.405,
+        "news_article": 0.3417,
+        "academic_essay": 0.3439,
+        "marketing_copy": 0.3571,
+        "discussion_board": 0.3477,
+        "application_essay": 0.3458
+      },
+      "plan_tier_used": "Starter",
+      "settings_used": null,
+      "sample_count": 30,
+      "successful_test_count": 30,
+      "flagged_test_count": 0
+    },
+    {
+      "slug": "ai-humanize-io",
+      "rank": 12,
+      "rank_change": -2,
+      "last_tested_at": "2026-12-01T19:31:48.164+00:00",
+      "scores": {
+        "composite": 52.96,
+        "bypass_rate": 0.3564,
+        "meaning_preservation": 0.7017,
+        "readability": 0.5773,
+        "consistency_across_categories": 0.9295
+      },
+      "score_intervals": {
+        "bypass_rate_ci_95": [
+          0.3188,
+          0.3921
+        ],
+        "meaning_preservation_ci_95": [
+          0.6609,
+          0.7422
+        ]
+      },
+      "penalties_applied": [
+        {
+          "code": "length_inflation",
+          "count": 3,
+          "score_delta": -3
+        }
+      ],
+      "confidence": "medium",
+      "detector_breakdown": {
+        "gptzero": 0.2486,
+        "pangram": 0,
+        "winston": 0.9936,
+        "zerogpt": 0,
+        "copyleaks": 0.8193,
+        "originality": 0.077
+      },
+      "category_breakdown": {
+        "blog_post": 0.4566,
+        "news_article": 0.2622,
+        "academic_essay": 0.3622,
+        "marketing_copy": 0.3747,
+        "discussion_board": 0.2861,
+        "application_essay": 0.3145
+      },
+      "plan_tier_used": "Basic",
+      "settings_used": null,
+      "sample_count": 30,
+      "successful_test_count": 30,
+      "flagged_test_count": 0
+    },
+    {
+      "slug": "clever-ai-humanizer",
+      "rank": 13,
+      "rank_change": -10,
+      "last_tested_at": "2026-12-01T18:08:03.601+00:00",
+      "scores": {
+        "composite": 52.06,
+        "bypass_rate": 0.5441,
+        "meaning_preservation": 0.5035,
+        "readability": 0.725,
+        "consistency_across_categories": 0.9492
+      },
+      "score_intervals": {
+        "bypass_rate_ci_95": [
+          0.5068,
+          0.5806
+        ],
+        "meaning_preservation_ci_95": [
+          0.4466,
+          0.5537
+        ]
+      },
+      "penalties_applied": [
+        {
+          "code": "severe_meaning_drift",
+          "count": 8,
+          "score_delta": -8
+        }
+      ],
+      "confidence": "medium",
+      "detector_breakdown": {
+        "gptzero": 0.8535,
+        "pangram": 0.2456,
+        "winston": 0.9989,
+        "zerogpt": 0.0127,
+        "copyleaks": 1,
+        "originality": 0.154
+      },
+      "category_breakdown": {
+        "blog_post": 0.5067,
+        "news_article": 0.4727,
+        "academic_essay": 0.5223,
+        "marketing_copy": 0.5599,
+        "discussion_board": 0.5499,
+        "application_essay": 0.6204
+      },
+      "plan_tier_used": "Free",
+      "settings_used": null,
+      "sample_count": 30,
+      "successful_test_count": 30,
+      "flagged_test_count": 0
+    },
+    {
+      "slug": "supwriter",
+      "rank": 14,
+      "rank_change": -5,
+      "last_tested_at": "2026-12-01T19:52:00.299+00:00",
+      "scores": {
+        "composite": 52.01,
+        "bypass_rate": 0.6044,
+        "meaning_preservation": 0.5468,
+        "readability": 0.5823,
+        "consistency_across_categories": 0.8812
+      },
+      "score_intervals": {
+        "bypass_rate_ci_95": [
+          0.5075,
+          0.7109
+        ],
+        "meaning_preservation_ci_95": [
+          0.4732,
+          0.6292
+        ]
+      },
+      "penalties_applied": [
+        {
+          "code": "severe_meaning_drift",
+          "count": 9,
+          "score_delta": -9
+        }
+      ],
+      "confidence": "medium",
+      "detector_breakdown": {
+        "gptzero": 0.4991,
+        "pangram": 0.5667,
+        "winston": 0.9777,
+        "zerogpt": 0.13,
+        "copyleaks": 0.9333,
+        "originality": 0.52
+      },
+      "category_breakdown": {
+        "blog_post": 0.6543,
+        "news_article": 0.6805,
+        "academic_essay": 0.5147,
+        "marketing_copy": 0.592,
+        "discussion_board": 0.8249,
+        "application_essay": 0.5085
+      },
+      "plan_tier_used": null,
+      "settings_used": null,
+      "sample_count": 30,
+      "successful_test_count": 30,
+      "flagged_test_count": 0
+    },
+    {
+      "slug": "humbot",
+      "rank": 15,
+      "rank_change": -2,
+      "last_tested_at": "2026-12-01T18:03:03.493+00:00",
+      "scores": {
+        "composite": 51.63,
+        "bypass_rate": 0.3296,
+        "meaning_preservation": 0.7457,
+        "readability": 0.702,
+        "consistency_across_categories": 0.9695
+      },
+      "score_intervals": {
+        "bypass_rate_ci_95": [
+          0.301,
+          0.3558
+        ],
+        "meaning_preservation_ci_95": [
+          0.7172,
+          0.7738
+        ]
+      },
+      "penalties_applied": [
+        {
+          "code": "length_inflation",
+          "count": 7,
+          "score_delta": -7
+        }
+      ],
+      "confidence": "low",
+      "detector_breakdown": {
+        "gptzero": 0.0499,
+        "pangram": 0,
+        "winston": 0.9856,
+        "zerogpt": 0,
+        "copyleaks": 0.9,
+        "originality": 0.042
+      },
+      "category_breakdown": {
+        "blog_post": 0.3791,
+        "news_article": 0.3361,
+        "academic_essay": 0.306,
+        "marketing_copy": 0.3409,
+        "discussion_board": 0.3407,
+        "application_essay": 0.2923
+      },
+      "plan_tier_used": "Basic",
+      "settings_used": null,
+      "sample_count": 30,
+      "successful_test_count": 20,
+      "flagged_test_count": 10
+    },
+    {
+      "slug": "hix-bypass",
+      "rank": 16,
+      "rank_change": -2,
+      "last_tested_at": "2026-12-01T19:15:14.627+00:00",
+      "scores": {
+        "composite": 50.54,
+        "bypass_rate": 0.3602,
+        "meaning_preservation": 0.7674,
+        "readability": 0.701,
+        "consistency_across_categories": 0.964
+      },
+      "score_intervals": {
+        "bypass_rate_ci_95": [
+          0.3354,
+          0.3863
+        ],
+        "meaning_preservation_ci_95": [
+          0.7414,
+          0.792
+        ]
+      },
+      "penalties_applied": [
+        {
+          "code": "length_inflation",
+          "count": 12,
+          "score_delta": -10
+        }
+      ],
+      "confidence": "medium",
+      "detector_breakdown": {
+        "gptzero": 0.1905,
+        "pangram": 0,
+        "winston": 0.9917,
+        "zerogpt": 0.0024,
+        "copyleaks": 0.9333,
+        "originality": 0.0433
+      },
+      "category_breakdown": {
+        "blog_post": 0.4066,
+        "news_article": 0.3389,
+        "academic_essay": 0.339,
+        "marketing_copy": 0.3942,
+        "discussion_board": 0.3202,
+        "application_essay": 0.3317
+      },
+      "plan_tier_used": "Standard",
+      "settings_used": null,
+      "sample_count": 30,
+      "successful_test_count": 30,
+      "flagged_test_count": 0
+    },
+    {
+      "slug": "walter-writes",
+      "rank": 17,
+      "rank_change": -2,
+      "last_tested_at": "2026-12-01T19:14:59.661+00:00",
+      "scores": {
+        "composite": 39,
+        "bypass_rate": 0.3276,
+        "meaning_preservation": 0.6022,
+        "readability": 0.6427,
+        "consistency_across_categories": 0.9692
+      },
+      "score_intervals": {
+        "bypass_rate_ci_95": [
+          0.2906,
+          0.3621
+        ],
+        "meaning_preservation_ci_95": [
+          0.5176,
+          0.6757
+        ]
+      },
+      "penalties_applied": [
+        {
+          "code": "severe_meaning_drift",
+          "count": 4,
+          "score_delta": -4
+        },
+        {
+          "code": "length_inflation",
+          "count": 10,
+          "score_delta": -10
+        }
+      ],
+      "confidence": "medium",
+      "detector_breakdown": {
+        "gptzero": 0.139,
+        "pangram": 0.0383,
+        "winston": 0.9647,
+        "zerogpt": 0,
+        "copyleaks": 0.7667,
+        "originality": 0.0567
+      },
+      "category_breakdown": {
+        "blog_post": 0.3109,
+        "news_article": 0.3826,
+        "academic_essay": 0.3059,
+        "marketing_copy": 0.3421,
+        "discussion_board": 0.3013,
+        "application_essay": 0.337
+      },
+      "plan_tier_used": "Starter",
+      "settings_used": null,
+      "sample_count": 30,
+      "successful_test_count": 30,
+      "flagged_test_count": 0
+    }
+  ],
+  "unavailable_humanizers": []
+}

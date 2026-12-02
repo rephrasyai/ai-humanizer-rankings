@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% from "_logo.html" import logo with context %}
+{% block body %}
+<section class="intro">
+  <p class="eyebrow">Updated {{ month }}</p>
+  <h1>Best AI humanizer for {{ dname }}</h1>
+  <p class="lede">Which humanizers get past {{ dname }} most often, and which of them keep your text intact. From the public benchmarks' {{ month }} tests, with meaning checked by AI judges.</p>
+</section>
+{% for b in blocks %}
+<section class="bench">
+  <h2>{{ b.c.source_name }} · {{ b.c.cycle_label }}</h2>
+  <ul class="verdict">
+    {% if b.top.pass < 0.2 %}<li>No humanizer gets past {{ dname }} reliably here: even the best, {{ b.top.t.name }}, is rated human only {{ "%.0f"|format(b.top.pass * 100) }}% of the time.</li>{% endif %}
+    <li>Most often rated human by {{ dname }}: {{ logo(b.top.t.id, b.top.t.name, 18) }} <a href="{{ root }}humanizers/{{ b.top.t.id }}/"><b>{{ b.top.t.name }}</b></a> ({{ "%.0f"|format(b.top.pass * 100) }}%).</li>
+    {% if b.balance and b.balance.t.id != b.top.t.id %}<li>Best pick that also keeps the meaning: {{ logo(b.balance.t.id, b.balance.t.name, 18) }} <a href="{{ root }}humanizers/{{ b.balance.t.id }}/"><b>{{ b.balance.t.name }}</b></a>, rated human {{ "%.0f"|format(b.balance.pass * 100) }}% of the time, keeps {{ "%.0f"|format(b.balance.t.judged_meaning * 100) }}/100 of the meaning.</li>
+    {% elif b.balance %}<li>It also keeps {{ "%.0f"|format(b.balance.t.judged_meaning * 100) }}/100 of the meaning, so it is the best pick here.</li>{% endif %}
+  </ul>
+  <div class="table-wrap"><table class="sortable">
+    <thead><tr><th data-sort="r" data-dir="asc" aria-sort="ascending">#</th><th data-sort="n" data-dir="asc">Humanizer</th>
+      <th data-sort="p">Rated human by {{ dname }}</th><th class="num" data-sort="m">Keeps meaning</th><th class="num" data-sort="i" data-dir="asc">Made-up details</th><th class="num" data-sort="o" data-dir="asc">Overall rank</th></tr></thead>
+    <tbody>{% for x in b.rows %}<tr data-s-r="{{ x.rank }}" data-s-n="{{ x.t.name }}" data-s-p="{{ x.pass }}" data-s-m="{{ x.t.judged_meaning }}" data-s-i="{{ x.t.invented_per_text }}" data-s-o="{{ x.t.our_rank }}">
+      <td class="muted">{{ x.rank }}</td><td class="name">{{ logo(x.t.id, x.t.name, 22) }}<a href="{{ root }}humanizers/{{ x.t.id }}/">{{ x.t.name }}</a></td>
+      <td class="scorecell"><span class="bar"><i style="width: {{ x.pass * 100 }}%"></i></span><b>{{ "%.0f"|format(x.pass * 100) }}%</b></td>
+      <td class="num strong">{{ "%.0f"|format(x.t.judged_meaning * 100) }}</td><td class="num{% if x.t.invented_per_text >= 2 %} bad{% endif %}">{{ "%.1f"|format(x.t.invented_per_text) }}</td>
+      <td class="num muted">#{{ x.t.our_rank }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+</section>
+{% endfor %}
+<p class="legend">"Rated human": the average human score {{ dname }} gave each tool's rewrites in the benchmark's test (100% = every rewrite rated fully human). It is the benchmark's own number. "Keeps meaning" and "Made-up details" are rated by our AI judges over all texts. <a href="{{ root }}methodology/">How it works</a></p>
+<section><h2>Other detectors</h2><ul class="chips">{% for k, n in others %}<li><a href="{{ root }}detectors/{{ k }}/">{{ n }}</a></li>{% endfor %}</ul></section>
+{% endblock %}

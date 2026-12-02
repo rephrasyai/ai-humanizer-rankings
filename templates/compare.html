@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% from "_logo.html" import logo with context %}
+{% macro row(label, va, vb, fa, fb, hb) %}<tr><th>{{ label }}</th>
+  <td class="num{% if hb is not none and ((va > vb) if hb else (va < vb)) %} win{% endif %}">{{ fa }}</td>
+  <td class="num{% if hb is not none and ((vb > va) if hb else (vb < va)) %} win{% endif %}">{{ fb }}</td></tr>{% endmacro %}
+{% macro ratings(x) %}{% for j, v in x.meaning.items() %}{{ v }}{% if not loop.last %} / {% endif %}{% endfor %}{% endmacro %}
+{% block body %}
+<section class="intro">
+  <p class="eyebrow">Updated {{ month }}</p>
+  <h1 class="with-logo">{{ logo(a, an, 44) }}<span>{{ an }} <span class="muted">vs</span> {{ bn }}</span>{{ logo(b, bn, 44) }}</h1>
+  <p class="lede">Both were tested on the same texts by {{ shared|map(attribute="c.source_name")|join(" and ") }}. Here is who gets past detectors more often, who keeps the content right, and how their rewrites differ.</p>
+</section>
+
+{% for s in shared %}{% set A = s.a %}{% set B = s.b %}
+<section class="bench">
+  <h2>{{ s.c.source_name }} · {{ s.c.cycle_label }}</h2>
+  <ul class="verdict">{% for line in s.verdict %}<li>{{ line }}</li>{% endfor %}</ul>
+  <div class="table-wrap narrow"><table class="vs">
+    <thead><tr><th></th><th class="num">{{ logo(a, an, 18) }} <a href="{{ root }}humanizers/{{ a }}/">{{ an }}</a></th><th class="num">{{ logo(b, bn, 18) }} <a href="{{ root }}humanizers/{{ b }}/">{{ bn }}</a></th></tr></thead>
+    <tbody>
+      {{ row("Our rank", A.our_rank, B.our_rank, "#" ~ A.our_rank, "#" ~ B.our_rank, false) }}
+      {{ row("Score", A.our_composite, B.our_composite, "%.1f"|format(A.our_composite), "%.1f"|format(B.our_composite), true) }}
+      {{ row("Keeps meaning", A.judged_meaning, B.judged_meaning, "%.0f"|format(A.judged_meaning * 100), "%.0f"|format(B.judged_meaning * 100), true) }}
+      {{ row("Made-up details per text", A.invented_per_text, B.invented_per_text, "%.1f"|format(A.invented_per_text), "%.1f"|format(B.invented_per_text), false) }}
+      {{ row("Left-out points per text", A.missing_per_text, B.missing_per_text, "%.1f"|format(A.missing_per_text), "%.1f"|format(B.missing_per_text), false) }}
+      {{ row("Passes detectors", A.bypass, B.bypass, "%.0f"|format(A.bypass * 100) ~ "%", "%.0f"|format(B.bypass * 100) ~ "%", true) }}
+      {{ row("Their rank", A.their_rank, B.their_rank, "#" ~ A.their_rank, "#" ~ B.their_rank, none) }}
+      {{ row("Their meaning score", A.their_meaning, B.their_meaning, "%.0f"|format(A.their_meaning * 100), "%.0f"|format(B.their_meaning * 100), none) }}
+    </tbody>
+  </table></div>
+
+  <h3>Same text, two rewrites</h3>
+  <p class="note">The texts where the two differ most.</p>
+  {% for e in s.examples %}
+  <details class="example"{% if loop.first %} open{% endif %}>
+    <summary>{{ e.category|cat }} · our judges: {{ an }} <span class="mscore m{{ e.a.bucket }}">{{ ratings(e.a) }}</span>, {{ bn }} <span class="mscore m{{ e.b.bucket }}">{{ ratings(e.b) }}</span></summary>
+    <div class="trio">
+      <div><h4>Original</h4><p>{{ e.input }}</p></div>
+      <div><h4>{{ an }} · {{ "%.1f"|format(e.a.inv) }} made-up details</h4><p>{{ e.a_text }}</p></div>
+      <div><h4>{{ bn }} · {{ "%.1f"|format(e.b.inv) }} made-up details</h4><p>{{ e.b_text }}</p></div>
+    </div>
+  </details>
+  {% endfor %}
+  <p><a href="{{ root }}{{ s.c.path }}{{ a }}/">Every {{ an }} text</a> · <a href="{{ root }}{{ s.c.path }}{{ b }}/">Every {{ bn }} text</a> · <a href="{{ root }}{{ s.c.path }}">Full {{ s.c.source_name }} ranking</a></p>
+</section>
+{% endfor %}
+<p class="legend">Green: the better of the two. "Their rank" and "their meaning score" are the benchmark's own numbers. <a href="{{ root }}methodology/">How the score works</a></p>
+{% endblock %}

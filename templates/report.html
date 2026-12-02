@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% from "_logo.html" import logo with context %}
+{% from "_evidence.html" import card, legend with context %}
+{% block body %}
+<section class="intro">
+  <p class="eyebrow">Monthly report</p>
+  <h1>AI humanizer rankings: {{ r.label }}</h1>
+  <p class="lede">What the public humanizer benchmarks found this month, once every rewrite is read by AI judges instead of compared by word similarity.</p>
+</section>
+
+<section class="card short">
+  <h2>The short version</h2>
+  <ul>{% for line in r.short %}<li>{{ line|safe }}</li>{% endfor %}</ul>
+</section>
+
+<section>
+  <h2>Who leads</h2>
+  <div class="ex-grid">
+  {% for c, top in r.leaders %}
+    <div class="card"><h3>{{ c.source_name }}</h3>
+      {% for t in top %}<div class="lrow"><span class="lrank">{{ t.our_rank }}</span>{{ logo(t.id, t.name, 30, "lc-logo") }}<div class="lname"><a href="{{ root }}humanizers/{{ t.id }}/">{{ t.name }}</a><div class="lbar"><i style="width: {{ t.our_composite }}%"></i></div></div><div class="lscore">{{ "%.1f"|format(t.our_composite) }}<small>{% if t.delta > 0 %}<span class="up">▲{{ t.delta }}</span> was #{{ t.their_rank }}{% elif t.delta < 0 %}<span class="down">▼{{ -t.delta }}</span> was #{{ t.their_rank }}{% else %}was #{{ t.their_rank }} too{% endif %}</small></div></div>{% endfor %}
+      <p><a href="{{ root }}{{ c.path }}">Full {{ c.source_name }} results →</a></p>
+    </div>
+  {% endfor %}
+  </div>
+</section>
+
+<section>
+  <h2>Changes since last month</h2>
+  {% if r.mom %}
+  {% for c, rows in r.mom %}<h3>{{ c.source_name }}</h3><ul class="verdict">{% for t, prev, d in rows %}<li>{{ logo(t.id, t.name, 18) }} <b>{{ t.name }}</b>: #{{ prev }} → #{{ t.our_rank }} {% if d > 0 %}<span class="up">▲{{ d }}</span>{% elif d < 0 %}<span class="down">▼{{ -d }}</span>{% endif %}</li>{% else %}<li>No changes in our ranking.</li>{% endfor %}</ul>{% endfor %}
+  {% else %}<p class="note">{{ r.label }} is the first month we track, so there is nothing to compare yet. From next month on, this section shows who moved up or down.</p>{% endif %}
+</section>
+
+<section>
+  <h2>Why our ranking differs from theirs</h2>
+  <div class="ex-grid">{% for c, ms in r.movers %}<div class="card movers"><h3>{{ c.source_name }}</h3><ul>{% for m in ms %}<li>{{ logo(m.id, m.name, 18) }} <b>{{ m.name }}</b> {% if m.delta > 0 %}<span class="up">▲{{ m.delta }}</span>{% else %}<span class="down">▼{{ -m.delta }}</span>{% endif %}: {{ m.why }}</li>{% endfor %}</ul></div>{% endfor %}</div>
+</section>
+
+<section>
+  <h2>Best by detector</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Detector</th>{% for c in r.cycles %}<th>{{ c.source_name }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for dk, dn, cells in r.detectors %}<tr><td><a href="{{ root }}detectors/{{ dk }}/">{{ dn }}</a></td>{% for x in cells %}<td>{% if x == "none" %}<span class="muted">nobody gets past reliably</span>{% elif x %}{{ logo(x.t.id, x.t.name, 18) }} {{ x.t.name }} <span class="muted">{{ "%.0f"|format(x.pass * 100) }}%</span>{% else %}<span class="muted">not tested</span>{% endif %}</td>{% endfor %}</tr>{% endfor %}</tbody>
+  </table></div>
+  <p class="legend">Most often rated human by that detector, among tools that do not keep clearly less meaning than the typical tool. "Nobody gets past reliably": even the best tool is rated human less than 20% of the time.</p>
+</section>
+
+<section>
+  <h2>Best by text type</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Text type</th>{% for c in r.cycles %}<th>{{ c.source_name }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for tk, tn, cells in r.types %}<tr><td><a href="{{ root }}text-types/{{ tk }}/">{{ tn }}</a></td>{% for x in cells %}<td>{% if x %}{{ logo(x.t.id, x.t.name, 18) }} {{ x.t.name }} <span class="muted">{{ "%.1f"|format(x.score) }}</span>{% else %}<span class="muted">not tested</span>{% endif %}</td>{% endfor %}</tr>{% endfor %}</tbody>
+  </table></div>
+</section>
+
+{% if r.example %}
+<section>
+  <h2>What their meaning check missed</h2>
+  <p class="note">{{ r.check.kept_invented }} of the {{ r.check.kept }} rewrites the benchmarks rated "meaning kept" contain made-up details; {{ r.check.penalised_fine }} of the {{ r.check.penalised }} they marked down were actually fine. The clearest case this month:</p>
+  {{ legend() }}
+  {{ card(r.example) }}
+  <p><a href="{{ root }}evidence/">All examples →</a></p>
+</section>
+{% endif %}
+{% endblock %}

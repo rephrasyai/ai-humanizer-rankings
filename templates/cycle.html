@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% from "_logo.html" import logo with context %}
+{% block body %}
+<section class="intro">
+  <h1>{{ c.source_name }} {{ c.cycle_label }} results, re-scored for meaning</h1>
+  <p>Source: <a href="{{ c.source_site }}">{{ c.source_site }}</a>, run by {{ c.operator }}. Data taken at upstream commit <a href="{{ c.commit_url }}"><code>{{ c.commit[:10] }}</code></a>.{% if not c.preregistered %} <span class="pill warn">not pre-registered</span>{% endif %}</p>
+</section>
+<p class="meta">{{ c.tools|length }} humanizers · {{ c.texts_per_tool }} texts each · {{ c.detector_count }} detectors</p>
+{% include "table.html" %}
+
+<section>
+  <h2>Does their meaning score see what the judges see?</h2>
+  <div class="split">
+    <figure class="card">{{ c.scatter_svg|safe }}
+      <p class="legend">Each dot is one rewrite; hover for details, click to read it.{% if c.below_edge %} {{ c.below_edge }} {{ 'text' if c.below_edge == 1 else 'texts' }} below {{ c.edge }} {{ 'is' if c.below_edge == 1 else 'are' }} drawn at the left edge.{% endif %}</p>
+    </figure>
+    <ul class="facts">
+      <li>Correlation between their similarity and the judges' meaning, all {{ c.stats.texts }} texts: <strong>{{ c.stats.similarity_vs_judged_meaning_corr }}</strong> (1 = in lockstep, 0 = unrelated)</li>
+      <li>Correlation between their similarity and invented details: <strong>{{ c.stats.similarity_vs_invented_corr }}</strong></li>
+      <li>Texts below 0.85, penalised as "meaning drift": {{ c.stats.below_085.texts }}, judged meaning <strong>{{ c.stats.below_085.judged_meaning }}</strong> of 5</li>
+      <li>Texts at or above 0.85: {{ c.stats.at_or_above_085.texts }}, judged meaning <strong>{{ c.stats.at_or_above_085.judged_meaning }}</strong> of 5</li>
+      <li>Agreement between the two judges: {{ c.stats.judges_agree_corr }}. Where they disagree by 2 or more, the filter below shows those texts.</li>
+      <li>Downloads: <a href="{{ root }}{{ c.data_path }}results.json">results.json</a> · <a href="{{ root }}{{ c.data_path }}judgments.jsonl">judgments.jsonl</a> · <a href="{{ root }}{{ c.data_path }}source.json">source.json</a> · <a href="{{ root }}{{ c.data_path }}evidence.jsonl">evidence.jsonl</a> (quoted problems)</li>
+    </ul>
+  </div>
+</section>
+
+<section id="texts">
+  <h2>Every text</h2>
+  <p class="note">All {{ c.stats.texts }} rewrites with both judges' ratings. Filter, sort by any column, open a text to read it next to the original. The address bar keeps the view, so you can share it.</p>
+  <div class="filters" data-for="texts-table">
+    <select data-filter="tool" aria-label="Humanizer"><option value="">All humanizers</option>{% for t in c.tools %}<option value="{{ t.id }}">{{ t.name }}</option>{% endfor %}</select>
+    <select data-filter="category" aria-label="Category"><option value="">All categories</option>{% for k in c.categories %}<option value="{{ k }}">{{ k|cat }}</option>{% endfor %}</select>
+    <select data-filter="meaning" aria-label="Judged meaning"><option value="">Any judged meaning</option><option value="high">Judges 4.5 or more</option><option value="mid">Judges 3.5 to 4</option><option value="low">Judges 3 or less</option></select>
+    <label><input type="checkbox" data-flag="penalised"> Penalised by them</label>
+    <label><input type="checkbox" data-flag="invented"> 3+ invented details</label>
+    <label><input type="checkbox" data-flag="disagree"> Judges disagree</label>
+    <button type="button" class="reset">Reset</button>
+    <span class="count" aria-live="polite"></span>
+  </div>
+  <div class="table-wrap">
+  <table id="texts-table" class="sortable">
+    <thead><tr>
+      <th data-sort="tool" data-dir="asc">Humanizer</th><th data-sort="category" data-dir="asc">Category</th>
+      <th class="num" data-sort="similarity" data-dir="asc">Their similarity</th><th class="num" data-sort="meaning">Meaning<br><small>{{ judges|join(" / ") }}</small></th>
+      <th class="num" data-sort="invented">Invented</th><th class="num" data-sort="lost">Lost points</th><th class="num" data-sort="length">Length<br><small>out / in</small></th><th></th>
+    </tr></thead>
+    <tbody>
+    {% for x in c.rows %}
+    <tr data-tool="{{ x.id }}" data-category="{{ x.category }}" data-meaning="{{ x.bucket }}" data-flags="{{ x.flags }}"
+        data-s-tool="{{ c.names.get(x.id, x.id) }}" data-s-category="{{ x.category }}" data-s-similarity="{{ x.their_similarity }}" data-s-meaning="{{ x.m }}"
+        data-s-invented="{{ x.inv }}" data-s-lost="{{ x.lost }}" data-s-length="{{ x.ratio }}">
+      <td class="name">{{ logo(x.id, c.names.get(x.id, x.id), 18) }}<a class="plain" href="{{ root }}humanizers/{{ x.id }}/">{{ c.names.get(x.id, x.id) }}</a></td>
+      <td>{{ x.category|cat }}</td>
+      <td class="num{% if 'penalised' in x.flags %} bad{% endif %}">{{ "%.3f"|format(x.their_similarity) if x.their_similarity is not none else "–" }}</td>
+      <td class="num"><span class="mscore m{{ x.bucket }}">{% for j, v in x.meaning.items() %}{{ v }}{% if not loop.last %} / {% endif %}{% endfor %}</span></td>
+      <td class="num{% if x.inv >= 3 %} bad{% endif %}">{{ "%.1f"|format(x.inv) }}</td>
+      <td class="num">{{ "%.1f"|format(x.lost) }}</td>
+      <td class="num muted">{{ x.ratio }}%</td>
+      <td><a href="{{ x.id }}/#t-{{ x.sample_id }}">Read</a></td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</section>
+{% endblock %}

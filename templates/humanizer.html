@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% from "_logo.html" import logo with context %}
+{% from "_evidence.html" import card, legend with context %}
+{% block body %}
+<section class="intro">
+  <p class="eyebrow">Updated {{ month }}</p>
+  <h1 class="with-logo">{{ logo(tid, tname, 48) }}<span>{{ tname }} review: meaning, bypass and rank</span></h1>
+  <p class="lede">How {{ tname }} does in {{ "both public benchmarks" if profs|length > 1 else "the public benchmark that tests it" }}, with every rewrite read by AI judges: does it get past detectors, and is the content still right?{% if website %} Website: <a href="{{ website }}" rel="nofollow noopener">{{ website|replace("https://", "")|replace("www.", "") }}</a>.{% endif %}</p>
+</section>
+
+{% for p in profs %}{% set t = p.t %}{% set c = p.c %}
+<section class="bench">
+  <h2>{{ c.source_name }} · {{ c.cycle_label }}</h2>
+  <p class="summary"><strong>#{{ t.our_rank }} of {{ p.n }}</strong> in our ranking ({% if t.delta > 0 %}up from #{{ t.their_rank }}{% elif t.delta < 0 %}down from #{{ t.their_rank }}{% else %}#{{ t.their_rank }} in theirs too{% endif %}{% if t.delta %} in theirs{% endif %}). Gets past AI detectors <strong>{{ "%.0f"|format(t.bypass * 100) }}%</strong> of the time, keeps <strong>{{ "%.0f"|format(t.judged_meaning * 100) }}/100</strong> of the meaning, and makes up {{ "%.1f"|format(t.invented_per_text) }} details per text.</p>
+  <div class="proscons three">
+    <div class="card"><h3 class="good-h">Stronger than most</h3><ul>{% for l in p.better %}<li>{{ l }}</li>{% else %}<li class="muted">Nothing clearly above the field.</li>{% endfor %}</ul></div>
+    <div class="card"><h3 class="neutral-h">About typical</h3><ul>{% for l in p.typical %}<li>{{ l }}</li>{% else %}<li class="muted">–</li>{% endfor %}</ul></div>
+    <div class="card"><h3 class="bad-h">Weaker than most</h3><ul>{% for l in p.worse %}<li>{{ l }}</li>{% else %}<li class="muted">Nothing clearly below the field.</li>{% endfor %}</ul></div>
+  </div>
+  <p class="legend">Compared with the median of all {{ p.n }} tools in this benchmark. "About typical": the difference is smaller than chance alone would explain with about {{ t.texts_judged }} texts per tool.</p>
+  <h3 class="ev-h">What goes wrong</h3>
+  <p class="check-line">The benchmark said {{ tname }} kept the meaning in <strong>{{ p.check.kept }} of {{ p.check.texts }}</strong> texts. Our judges found made-up details in <strong>{{ p.check.kept_invented }}</strong> of those.{% if p.check.penalised_fine %} And {{ p.check.penalised_fine }} of the {{ p.check.penalised }} it marked down were actually fine.{% endif %} The worst cases:</p>
+  {% if p.issues %}
+  {{ legend() }}
+  {% for e in p.issues %}{{ card(e, open=loop.first, show_tool=false) }}{% endfor %}
+  {% else %}
+  <p class="muted">No rewrite of {{ tname }} this month had problems worth showing.</p>
+  {% endif %}
+  <p><a href="{{ root }}{{ c.path }}{{ tid }}/">All {{ t.texts_judged }} texts by {{ tname }} →</a></p>
+</section>
+{% endfor %}
+
+{% if compares %}
+<section>
+  <h2>Compare {{ tname }}</h2>
+  <ul class="chips">{% for n, path in compares %}<li><a href="{{ root }}{{ path }}">{{ tname }} vs {{ n }}</a></li>{% endfor %}</ul>
+</section>
+{% endif %}
+
+<section>
+  <h2>History</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Cycle</th><th>Benchmark</th><th class="num">Our rank</th><th class="num">Their rank</th><th class="num">Score</th><th class="num">Keeps meaning</th><th class="num">Made-up details</th><th class="num">Passes detectors</th></tr></thead>
+    <tbody>{% for c, t in history %}<tr><td><a href="{{ root }}{{ c.path }}">{{ c.cycle_label }}</a></td><td>{{ c.source_name }}</td><td class="num">#{{ t.our_rank }} of {{ c.tools|length }}</td><td class="num muted">#{{ t.their_rank }}</td><td class="num">{{ "%.1f"|format(t.our_composite) }}</td><td class="num">{{ "%.0f"|format(t.judged_meaning * 100) }}</td><td class="num">{{ "%.1f"|format(t.invented_per_text) }}</td><td class="num">{{ "%.0f"|format(t.bypass * 100) }}%</td></tr>{% endfor %}</tbody>
+  </table></div>
+  <p class="legend">A new row every month. <a href="{{ root }}methodology/">How the score works</a></p>
+</section>
+{% endblock %}

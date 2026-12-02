@@ -1,0 +1,12 @@
+{
+ "version": "1",
+ "written": "2026-12-02T11:58:16+00:00",
+ "note": "Method v1 was written on 2026-12-02, after the December 2026 cycles of both sources had been looked at; those two cycles are therefore marked as not pre-registered. Every later cycle is scored with the files hashed here, committed before the cycle was published upstream.",
+ "files": {
+  "method/method.json": "06e0adbe7d7ac62a277f0af522d20c1581bcbd3418475ff4f42a94df4465c7df",
+  "method/judge_prompt.txt": "eb22788ab06f19fc2ec1cef9093d24cca07b6ff8ebf4b463c7dc4ddc317d436c",
+  "pipeline/score.py": "466627ce5a8c8d536fb97a26f83e8931d5360e04cd6002cdd2a185f208151b85",
+  "pipeline/sources.py": "7e192bfe76326416b15b3b68bd1f9d66297d097cd0cccb2320013868edc45dcb",
+  "pipeline/judge.py": "27597578452db0ece99c1d63cbae3e8cfe20c1f1e2cf098094a0440d33dd19c6"
+ }
+}

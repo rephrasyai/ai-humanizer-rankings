@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% from "_logo.html" import logo with context %}
+{% block body %}
+<section class="intro">
+  <p class="eyebrow">Updated {{ month }}</p>
+  <h1>Best AI humanizer for each kind of text</h1>
+  <p class="lede">Essays, blog posts, emails and marketing copy behave differently. Pick what you write to see which humanizer does best on exactly that.</p>
+</section>
+<div class="compare-groups">
+{% for k, n, tops in items %}
+  <a class="card det-card" href="{{ root }}text-types/{{ k }}/">
+    <h2>{{ n }}</h2>
+    {% for src, x in tops %}<p class="small-inline">{{ src }}: {{ logo(x.t.id, x.t.name, 18) }} <b>{{ x.t.name }}</b> {{ "%.1f"|format(x.score) }}</p>{% endfor %}
+    <span class="go">See ranking →</span>
+  </a>
+{% endfor %}
+</div>
+{% endblock %}

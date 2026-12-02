@@ -1,0 +1,44 @@
+{% from "_logo.html" import logo with context %}
+{% macro th(key, label, tip, dir="desc", num=true) %}<th class="{{ 'num' if num }}" data-sort="{{ key }}"{% if dir == 'asc' %} data-dir="asc"{% endif %}><span class="th-l">{{ label }}</span>{% if tip %} <span class="info" title="{{ tip }}" aria-label="{{ tip }}">i</span>{% endif %}</th>{% endmacro %}
+{% macro cell(r, key, text) %}<td class="num mono{% if r.medal and r.medal[key] %} top top{{ r.medal[key] }}{% endif %}">{{ text }}</td>{% endmacro %}
+<div class="board" data-board>
+  {% if c.type_names %}
+  <div class="board-bar">
+    <label>Text type <select data-view-select aria-label="Text type">
+      <option value="all">All text types</option>
+      {% for k, n in c.type_names %}<option value="{{ k }}">{{ n }}</option>{% endfor %}
+    </select></label>
+    <span class="muted small-inline" data-view-note hidden>Score for this text type only · <a href="{{ root }}text-types/">all text-type rankings</a></span>
+  </div>
+  {% endif %}
+  {% for view, rows in c.board.items() %}
+  <div class="table-wrap" data-view="{{ view }}"{% if view != 'all' %} hidden{% endif %}>
+  <table class="rank sortable">
+    <thead><tr>
+      {{ th("rank", "Rank", "", "asc", false) }}{{ th("name", "Humanizer", "", "asc", false) }}
+      {{ th("score", "Score", "Out of 100: detector results, meaning, readability and consistency") }}
+      {{ th("bypass", "Passes detectors", "How often the rewrites got past the benchmark's AI detectors") }}
+      {{ th("meaning", "Keeps meaning", "How much of the content is still right, rated by two AI judges (0-100)") }}
+      {{ th("invented", "Made-up details", "Facts, names, numbers or claims not in the original, per text", "asc") }}
+      {{ th("lost", "Left-out points", "Points of the original the rewrite drops, per text", "asc") }}
+    </tr></thead>
+    <tbody>
+    {% for r in rows %}
+    <tr data-s-rank="{{ r.rank }}" data-s-name="{{ r.name }}" data-s-score="{{ r.score }}" data-s-bypass="{{ r.bypass }}" data-s-meaning="{{ r.meaning }}" data-s-invented="{{ r.invented }}" data-s-lost="{{ r.lost }}">
+      <td class="rankcell"><span class="big-rank">{{ r.rank }}</span>
+        {% if view == 'all' %}<span class="move">{% if r.delta > 0 %}<span class="up">▲{{ r.delta }}</span> was #{{ r.their_rank }}{% elif r.delta < 0 %}<span class="down">▼{{ -r.delta }}</span> was #{{ r.their_rank }}{% else %}= their #{{ r.their_rank }}{% endif %}</span>
+        {% else %}<span class="move">#{{ r.overall }} overall</span>{% endif %}</td>
+      <td class="who"><div class="whobox">{{ logo(r.id, r.name, 30) }}<span><a href="{{ root }}humanizers/{{ r.id }}/">{{ r.name }}</a><small>{{ r.domain }}</small></span></div></td>
+      <td class="num scorecell{% if r.medal and r.medal.score %} top top{{ r.medal.score }}{% endif %}"><span class="bar"><i style="width: {{ r.score }}%"></i></span><b class="mono">{{ "%.1f"|format(r.score) }}</b></td>
+      {{ cell(r, "bypass", "%.0f%%"|format(r.bypass * 100)) }}
+      {{ cell(r, "meaning", "%.0f"|format(r.meaning * 100)) }}
+      {{ cell(r, "invented", "%.1f"|format(r.invented)) }}
+      {{ cell(r, "lost", "%.1f"|format(r.lost)) }}
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  {% endfor %}
+  <p class="legend">Shaded: the top three in each column. Click a column to sort · <a href="{{ root }}methodology/">how the score works</a></p>
+</div>

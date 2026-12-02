@@ -1,0 +1,42 @@
+{
+  "version": "2",
+  "written": "2026-12-02",
+  "summary": "Re-scores the published cycles of public AI humanizer benchmarks. Everything except meaning is taken from the source benchmark unchanged; meaning is rated by two LLM judges from different vendors instead of embedding similarity, and the source's meaning-drift penalty is dropped because meaning is already part of the score.",
+  "judges": [
+    {
+      "id": "gpt",
+      "vendor": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "gemini",
+      "vendor": "google",
+      "model": "gemini-4-neon",
+      "location": "global",
+      "thinking_level": "low"
+    }
+  ],
+  "judge_prompt_file": "method/judge_prompt.txt",
+  "meaning_scale": "judged meaning 1-5 per judge; per text the mean of the judges; mapped to 0-1 as (m - 1) / 4; per tool the mean over its texts",
+  "weights": {
+    "bypass": 42,
+    "meaning": 32,
+    "readability": 16,
+    "consistency": 10
+  },
+  "taken_from_source": [
+    "bypass",
+    "readability",
+    "consistency",
+    "penalties other than meaning drift"
+  ],
+  "dropped_penalty_codes": [
+    "severe_meaning_drift"
+  ],
+  "composite": "42 * bypass + 32 * judged_meaning + 16 * readability + 10 * consistency - kept penalties, clamped to 0-100",
+  "texts_judged": "every test the source lists with an output; failed tests are left out, as in the source",
+  "blind": "the judges see only the original and the rewrite, never the tool's name",
+  "changes": {
+    "2": "Second judge gemini-3.8-flash replaced by gemini-4-neon after both were run on every December 2026 text: agreement with the GPT judge on meaning rose from 0.38 to 0.63 (AI Humanizer Benchmark) and 0.64 to 0.77 (HumanizerBench); Flash rated almost everything 5 of 5. Rankings barely moved (rank correlation 0.99 and 0.97). Version 1 files and results are kept in method/v1/ and data/<source>/2026-12/v1/."
+  }
+}

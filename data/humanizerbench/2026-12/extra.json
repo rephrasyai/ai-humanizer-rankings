@@ -1,0 +1,12 @@
+{
+ "commit": "0efc26c3964bc0803b73e36cb35a51181e201a6a",
+ "files": [
+  {
+   "name": "detector-scores.json",
+   "url": "https://raw.githubusercontent.com/HumanizerBench/humanizerbench/0efc26c3964bc0803b73e36cb35a51181e201a6a/data/cycles/December%202026/detector-scores.json",
+   "sha256": "5c134c74e4fa737a4ccd9f19711d40413c6c3721a9b67c69ae51b8a306366cfc",
+   "bytes": 606137
+  }
+ ],
+ "upstream_manifest": {}
+}

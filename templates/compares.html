@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% from "_logo.html" import logo with context %}
+{% block body %}
+<section class="intro">
+  <p class="eyebrow">Updated {{ month }}</p>
+  <h1>AI humanizer comparisons</h1>
+  <p class="lede">Two humanizers at a time, on the same benchmark texts: rank, judged meaning, invented details, bypass rate, and the rewrites where they differ most.</p>
+</section>
+<div class="compare-groups">
+{% for n, i, others in groups %}
+  <section class="card">
+    <h2>{{ logo(i, n, 26) }} <a class="plain" href="{{ root }}humanizers/{{ i }}/">{{ n }}</a></h2>
+    <ul class="chips">{% for o, path in others %}<li><a href="{{ root }}{{ path }}">vs {{ o }}</a></li>{% endfor %}</ul>
+  </section>
+{% endfor %}
+</div>
+{% endblock %}

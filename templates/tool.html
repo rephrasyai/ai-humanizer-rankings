@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% from "_logo.html" import logo with context %}
+{% block body %}
+<section class="intro">
+  <h1 class="with-logo">{{ logo(t.id, t.name, 44) }}<span>{{ t.name }} in {{ c.source_name }} {{ c.cycle_label }}</span></h1>
+  <p>Settings the benchmark used: {% if t.settings %}<code>{{ t.settings }}</code>{% else %}default{% endif %}{% if t.plan %}, plan <code>{{ t.plan }}</code>{% endif %}. <a href="{{ root }}humanizers/{{ t.id }}/">{{ t.name }} across all benchmarks →</a></p>
+</section>
+
+<section class="tiles small-tiles">
+  <div class="tile"><div class="big">#{{ t.our_rank }}</div><p><strong>Our rank</strong> of {{ c.tools|length }}, score {{ "%.1f"|format(t.our_composite) }}. Theirs: #{{ t.their_rank }}, {{ "%.1f"|format(t.their_composite) }}.</p></div>
+  <div class="tile"><div class="big">{{ "%.0f"|format(t.judged_meaning * 100) }}</div><p><strong>Judged meaning</strong> ({% for j, v in t.judged_meaning_by_judge.items() %}{{ j }} {{ "%.0f"|format(v * 100) }}{% if not loop.last %}, {% endif %}{% endfor %}). Their similarity score: {{ "%.0f"|format(t.their_meaning * 100) }}.</p></div>
+  <div class="tile"><div class="big">{{ "%.1f"|format(t.invented_per_text) }}</div><p><strong>Invented details</strong> per text, on average across both judges.</p></div>
+  <div class="tile"><div class="big">{{ "%.1f"|format(t.missing_per_text) }}</div><p><strong>Lost points</strong> per text: things the original says that the rewrite drops.</p></div>
+  <div class="tile"><div class="big">{{ "%.0f"|format(t.bypass * 100) }}%</div><p><strong>Bypass rate</strong>, the benchmark's own detector result.</p></div>
+</section>
+
+<h2>By category</h2>
+<div class="table-wrap">
+<table class="sortable">
+  <thead><tr><th data-sort="cat" data-dir="asc">Category</th><th class="num" data-sort="n">Texts</th><th class="num" data-sort="m">Judged meaning <small>of 5</small></th><th class="num" data-sort="sim">Their similarity</th><th class="num" data-sort="inv" data-dir="asc">Invented</th><th class="num" data-sort="lost" data-dir="asc">Lost points</th></tr></thead>
+  <tbody>
+  {% for k in cats %}
+  <tr data-s-cat="{{ k.category }}" data-s-n="{{ k.texts }}" data-s-m="{{ k.m }}" data-s-sim="{{ k.sim }}" data-s-inv="{{ k.inv }}" data-s-lost="{{ k.lost }}">
+    <td><a href="?category={{ k.category }}#texts">{{ k.category|cat }}</a></td><td class="num">{{ k.texts }}</td><td class="num strong">{{ "%.2f"|format(k.m) }}</td>
+    <td class="num muted">{{ "%.3f"|format(k.sim) if k.sim is not none else "–" }}</td><td class="num">{{ "%.1f"|format(k.inv) }}</td><td class="num">{{ "%.1f"|format(k.lost) }}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+
+<section id="texts">
+<h2>Every text</h2>
+<div class="filters" data-for="tool-texts">
+  <select data-filter="category" aria-label="Category"><option value="">All categories</option>{% for k in cats %}<option value="{{ k.category }}">{{ k.category|cat }}</option>{% endfor %}</select>
+  <select data-filter="meaning" aria-label="Judged meaning"><option value="">Any judged meaning</option><option value="high">Judges 4.5 or more</option><option value="mid">Judges 3.5 to 4</option><option value="low">Judges 3 or less</option></select>
+  <label><input type="checkbox" data-flag="penalised"> Penalised by them</label>
+  <label><input type="checkbox" data-flag="invented"> 3+ invented details</label>
+  <label><input type="checkbox" data-flag="disagree"> Judges disagree</label>
+  <input type="search" placeholder="Search the texts" aria-label="Search the texts">
+  <button type="button" class="reset">Reset</button>
+  <span class="count" aria-live="polite"></span>
+</div>
+<div class="table-wrap">
+<table id="tool-texts" class="texts sortable grouped">
+  <thead><tr><th data-sort="category" data-dir="asc">Category</th><th class="num" data-sort="similarity" data-dir="asc">Their similarity</th><th class="num" data-sort="meaning">Meaning<br><small>{{ judges|join(" / ") }}</small></th><th class="num" data-sort="invented">Invented<br><small>{{ judges|join(" / ") }}</small></th><th data-sort="lost">Lost points</th></tr></thead>
+  {% for x in rows %}
+  <tbody id="t-{{ x.sample_id }}" class="item" data-category="{{ x.category }}" data-meaning="{{ x.bucket }}" data-flags="{{ x.flags }}"
+         data-s-category="{{ x.category }}" data-s-similarity="{{ x.their_similarity }}" data-s-meaning="{{ x.m }}" data-s-invented="{{ x.inv }}" data-s-lost="{{ x.lost }}">
+  <tr>
+    <td>{{ x.category|cat }}<br><span class="id">{{ x.sample_id[:8] }}</span></td>
+    <td class="num{% if 'penalised' in x.flags %} bad{% endif %}">{{ "%.3f"|format(x.their_similarity) if x.their_similarity is not none else "–" }}</td>
+    <td class="num"><span class="mscore m{{ x.bucket }}">{% for j, v in x.meaning.items() %}{{ v }}{% if not loop.last %} / {% endif %}{% endfor %}</span></td>
+    <td class="num">{% for j, v in x.invented.items() %}{{ v }}{% if not loop.last %} / {% endif %}{% endfor %}</td>
+    <td class="small">{% for j, pts in x.missing.items() %}{% if pts %}<b>{{ j }}</b><ul class="pts">{% for p in pts %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}{% endfor %}</td>
+  </tr>
+  <tr class="texts-row"><td colspan="5"><details><summary>Original and rewrite · {{ x.words_in }} → {{ x.words_out }} words</summary><div class="pair"><div><h4>Original</h4><p>{{ x.input }}</p></div><div><h4>Rewrite by {{ t.name }}</h4><p>{{ x.output }}</p></div></div></details></td></tr>
+  </tbody>
+  {% endfor %}
+</table>
+</div>
+<p class="legend">Ratings per judge in the order {{ judges|join(" / ") }}. Similarity in red: texts the benchmark penalised for meaning drift.</p>
+</section>
+{% endblock %}

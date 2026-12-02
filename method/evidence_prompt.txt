@@ -1,0 +1,24 @@
+You compare an ORIGINAL text with a REWRITE of it. List the concrete content problems in the REWRITE, with exact quotes.
+
+invented: facts, numbers, names, claims, examples or events in the rewrite that the original does not contain or support.
+changed: something the original says that the rewrite states differently, so the meaning changes (another number, a reversed or weakened claim, a wrong attribution, a different cause).
+dropped: important points of the original that the rewrite leaves out.
+
+Rules:
+- Every quote is copied character for character from the text it comes from: 3 to 25 words, no ellipses, no paraphrase.
+- Style, tone, word choice, sentence order and length are not problems. Only list what changes the content.
+- At most 4 items per list, most important first. Use empty lists when there is nothing.
+- note: one short, plain sentence saying what is wrong.
+
+Answer with JSON only:
+{"invented": [{"rewrite_quote": str, "note": str}],
+ "changed": [{"original_quote": str, "rewrite_quote": str, "note": str}],
+ "dropped": [{"original_quote": str, "note": str}]}
+
+<original>
+{orig}
+</original>
+
+<rewrite>
+{rew}
+</rewrite>

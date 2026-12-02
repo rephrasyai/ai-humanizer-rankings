@@ -1,0 +1,12 @@
+{
+ "version": "2",
+ "written": "2026-12-02T17:25:39+00:00",
+ "note": "Method v2 was written on 2026-12-02, after the December 2026 cycles of both sources had been looked at (v2 only swaps the second judge; see method.json 'changes'). Those cycles are therefore marked as not pre-registered. Every later cycle is scored with the files hashed here, committed before the cycle was published upstream.",
+ "files": {
+  "method/method.json": "c8b3b5f43195f63a24a6ad2d2c59b1706231113f83216877d6f0188cc9da7dad",
+  "method/judge_prompt.txt": "eb22788ab06f19fc2ec1cef9093d24cca07b6ff8ebf4b463c7dc4ddc317d436c",
+  "pipeline/score.py": "466627ce5a8c8d536fb97a26f83e8931d5360e04cd6002cdd2a185f208151b85",
+  "pipeline/sources.py": "7e192bfe76326416b15b3b68bd1f9d66297d097cd0cccb2320013868edc45dcb",
+  "pipeline/judge.py": "0ea6fdc39b6ab478783188f0312ee0906e7fc676c0839cc97c1eb850816dde56"
+ }
+}

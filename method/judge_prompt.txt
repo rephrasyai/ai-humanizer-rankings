@@ -1,0 +1,16 @@
+Compare a rewrite with its original. Judge content, not style or wording.
+
+meaning (1-5): 5 = all key points kept and not distorted; 3 = some points missing or blurred; 1 = different text.
+fluency (1-5): 5 = coherent, natural writing; 3 = some awkward joins or off-topic sentences; 1 = incoherent.
+invented_facts: number of concrete claims, names, numbers or details in the rewrite that the original does not support.
+missing_points: key points of the original that the rewrite lost (short).
+
+Answer with JSON only: {"meaning": int, "fluency": int, "invented_facts": int, "missing_points": [str]}
+
+<original>
+{orig}
+</original>
+
+<rewrite>
+{rew}
+</rewrite>

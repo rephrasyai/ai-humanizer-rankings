@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% from "_logo.html" import logo with context %}
+{% block body %}
+<section class="intro">
+  <p class="eyebrow">Updated {{ month }}</p>
+  <h1>AI humanizer reviews</h1>
+  <p class="lede">Every AI humanizer the public benchmarks test, re-scored with judged meaning. Open a tool for its strengths and weaknesses, its best and worst rewrites, and how it compares with the others.</p>
+</section>
+<div class="table-wrap">
+<table class="sortable">
+  <thead><tr>
+    <th data-sort="name" data-dir="asc" aria-sort="ascending">Humanizer</th>
+    {% for c in cycles %}<th class="num" data-sort="r{{ loop.index }}" data-dir="asc">{{ c.source_name }}<br><small>our rank</small></th><th class="num" data-sort="m{{ loop.index }}">Meaning<br><small>judges</small></th>{% endfor %}
+  </tr></thead>
+  <tbody>
+  {% for i, n, profs in products %}
+  <tr data-s-name="{{ n }}"{% for c in cycles %}{% set m = profs|selectattr("c.source", "equalto", c.source)|list %} data-s-r{{ loop.index }}="{{ m[0].t.our_rank if m else 999 }}" data-s-m{{ loop.index }}="{{ m[0].t.judged_meaning if m else -1 }}"{% endfor %}>
+    <td class="name">{{ logo(i, n, 22) }}<a href="{{ root }}humanizers/{{ i }}/">{{ n }}</a></td>
+    {% for c in cycles %}{% set m = profs|selectattr("c.source", "equalto", c.source)|list %}
+    {% if m %}<td class="num">#{{ m[0].t.our_rank }} <span class="muted">of {{ m[0].n }}</span></td><td class="num">{{ "%.0f"|format(m[0].t.judged_meaning * 100) }}</td>{% else %}<td class="num muted">–</td><td class="num muted">–</td>{% endif %}
+    {% endfor %}
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+<p class="legend">"–": not tested by that benchmark this month. Click a column to sort.</p>
+{% endblock %}

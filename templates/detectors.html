@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% from "_logo.html" import logo with context %}
+{% block body %}
+<section class="intro">
+  <p class="eyebrow">Updated {{ month }}</p>
+  <h1>Best AI humanizer for each AI detector</h1>
+  <p class="lede">Pick the detector you need to get past. Each page shows which humanizers it rates as human most often, and whether they keep your text intact.</p>
+</section>
+<div class="compare-groups">
+{% for k, n, tops in items %}
+  <a class="card det-card" href="{{ root }}detectors/{{ k }}/">
+    <h2>{{ n }}</h2>
+    {% for src, x in tops %}<p class="small-inline">{{ src }}: {{ logo(x.t.id, x.t.name, 18) }} <b>{{ x.t.name }}</b> {{ "%.0f"|format(x.pass * 100) }}%</p>{% endfor %}
+    <span class="go">See ranking →</span>
+  </a>
+{% endfor %}
+</div>
+{% endblock %}

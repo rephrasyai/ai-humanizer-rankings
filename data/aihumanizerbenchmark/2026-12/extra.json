@@ -1,0 +1,14 @@
+{
+ "commit": "3d4fb8de46a4500e9bb32059c29b46f07f234553",
+ "files": [
+  {
+   "name": "detector-scores.json",
+   "url": "https://raw.githubusercontent.com/AIHumanizerBenchmark/AIHumanizerBenchmark/3d4fb8de46a4500e9bb32059c29b46f07f234553/data/cycles/2026-12/detector-scores.json",
+   "sha256": "9e3f5153be91129770a62dc8ac6aaaa45e41981dad73b877afc4752da914f4df",
+   "bytes": 82894
+  }
+ ],
+ "upstream_manifest": {
+  "detector-scores.json": true
+ }
+}

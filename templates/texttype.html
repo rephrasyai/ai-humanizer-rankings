@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% from "_logo.html" import logo with context %}
+{% block body %}
+<section class="intro">
+  <p class="eyebrow">Updated {{ month }}</p>
+  <h1>Best AI humanizer for {{ plural }}</h1>
+  <p class="lede">How each humanizer does on {{ plural }} only: getting past AI detectors and keeping the content right. From the public benchmarks' {{ month }} tests, with meaning checked by AI judges.</p>
+</section>
+{% for b in blocks %}
+<section class="bench">
+  <h2>{{ b.c.source_name }} · {{ b.c.cycle_label }}</h2>
+  <ul class="verdict"><li>Best for {{ plural }}: {{ logo(b.rows[0].t.id, b.rows[0].t.name, 18) }} <a href="{{ root }}humanizers/{{ b.rows[0].t.id }}/"><b>{{ b.rows[0].t.name }}</b></a>, score {{ "%.1f"|format(b.rows[0].score) }}: gets past detectors {{ "%.0f"|format(b.rows[0].bypass * 100) }}% and keeps {{ "%.0f"|format(b.rows[0].meaning * 100) }}/100 of the meaning.</li></ul>
+  <div class="table-wrap"><table class="sortable">
+    <thead><tr><th data-sort="r" data-dir="asc" aria-sort="ascending">#</th><th data-sort="n" data-dir="asc">Humanizer</th><th data-sort="s">Score</th>
+      <th class="num" data-sort="b">Passes detectors</th><th class="num" data-sort="m">Keeps meaning</th><th class="num" data-sort="i" data-dir="asc">Made-up details</th><th class="num" data-sort="l" data-dir="asc">Left-out points</th><th class="num" data-sort="o" data-dir="asc">Overall rank</th></tr></thead>
+    <tbody>{% for x in b.rows %}<tr data-s-r="{{ x.rank }}" data-s-n="{{ x.t.name }}" data-s-s="{{ x.score }}" data-s-b="{{ x.bypass }}" data-s-m="{{ x.meaning }}" data-s-i="{{ x.invented }}" data-s-l="{{ x.lost }}" data-s-o="{{ x.t.our_rank }}">
+      <td class="muted">{{ x.rank }}</td><td class="name">{{ logo(x.t.id, x.t.name, 22) }}<a href="{{ root }}humanizers/{{ x.t.id }}/">{{ x.t.name }}</a></td>
+      <td class="scorecell"><span class="bar"><i style="width: {{ x.score }}%"></i></span><b>{{ "%.1f"|format(x.score) }}</b></td>
+      <td class="num">{{ "%.0f"|format(x.bypass * 100) }}%</td><td class="num strong">{{ "%.0f"|format(x.meaning * 100) }}</td>
+      <td class="num{% if x.invented >= 2 %} bad{% endif %}">{{ "%.1f"|format(x.invented) }}</td><td class="num">{{ "%.1f"|format(x.lost) }}</td><td class="num muted">#{{ x.t.our_rank }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  <p class="legend">Based on the {{ b.rows[0].texts }} {{ plural }} each tool rewrote in this benchmark. Score: same formula as the main ranking (detectors, meaning, readability, consistency), using only these texts.</p>
+</section>
+{% endfor %}
+<section><h2>Other text types</h2><ul class="chips">{% for k, n in others %}<li><a href="{{ root }}text-types/{{ k }}/">{{ n }}</a></li>{% endfor %}</ul></section>
+{% endblock %}
