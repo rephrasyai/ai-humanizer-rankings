@@ -293,8 +293,9 @@ def build():
     for f in ("style.css", "site.js"):
         shutil.copy(ROOT / "static" / f, SITE / "static" / f)
     shutil.copytree(ROOT / "static/logos", SITE / "static/logos")
-    for f in (ROOT / "static/favicon").iterdir():          # favicon.ico, icons and manifest live at the site root
-        shutil.copy(f, SITE / f.name)
+    for d in ("favicon", "root"):                            # favicon, icons, manifest and the IndexNow key live at the site root
+        for f in (ROOT / "static" / d).iterdir():
+            shutil.copy(f, SITE / f.name)
     urls = []
 
     def page(path, template, title, description, crumbs=(), crumb=None, ld=(), og=None, **ctx):
@@ -536,6 +537,42 @@ def build():
     page("proofs/", "proofs.html", "Proofs: Check Every Number Yourself",
          "Hashes, pinned upstream commits, pre-registration and a script to recompute every number on this site.",
          crumb="Proofs", prereg=prereg, judge_prompt=(ROOT / METHOD["judge_prompt_file"]).read_text(), cycles=cycles)
+
+    # llms.txt: a plain summary for AI assistants and their crawlers (llmstxt.org), rebuilt from the data every time
+    L = [f"# {SITE_NAME}", "",
+         f"> The public AI humanizer benchmarks (AI Humanizer Benchmark and HumanizerBench), re-scored every month with meaning "
+         f"rated by two LLM judges ({', '.join(j['model'] for j in METHOD['judges'])}) instead of embedding similarity. "
+         f"Detector results, readability and consistency are the benchmarks' own published data. Latest: {month}.", "",
+         "Every number on the site can be recomputed from the public repository; every judge answer is published.", "",
+         f"## Key findings ({month})", ""]
+    for c in latest:
+        top = ", ".join(f'{t["our_rank"]}. {t["name"]} ({t["our_composite"]:.1f})' for t in c["tools"][:5])
+        L.append(f'- {c["source_name"]}, re-scored for meaning: {top}.')
+    L += [f'- {chk["kept_invented"]} of {chk["kept"]} rewrites the benchmarks rated "meaning kept" contain made-up details '
+          f'according to the judges; embedding similarity and judged meaning barely correlate '
+          f'({", ".join(str(c["stats"]["similarity_vs_judged_meaning_corr"]) for c in latest)}).', "",
+          "## Rankings and reports", "",
+          f"- [Current rankings]({BASE_URL}): both benchmarks, re-scored, with filters by text type",
+          f"- [{month} report]({BASE_URL}reports/{base['report_key']}/): who leads, what changed, what the benchmarks' meaning check missed",
+          f"- [Evidence]({BASE_URL}evidence/): rewrites with invented or changed facts that passed the benchmarks' check, quoted word for word", "",
+          "## Best AI humanizer by detector", ""]
+    for k in det_keys:
+        cells = [f'{c["source_name"]}: {b["t"]["name"]} ({b["pass"] * 100:.0f}%)' for c in latest if k in c["det"] for b in [balance(c, c["det"][k])] if b]
+        L.append(f'- [{views.DETECTORS[k]}]({BASE_URL}detectors/{k}/): ' + ("; ".join(cells) or "no tool gets past it reliably"))
+    L += ["", "## Best AI humanizer by text type", ""]
+    for k in type_keys:
+        slug, title, plural = views.TYPES[k]
+        L.append(f'- [{title}]({BASE_URL}text-types/{slug}/): ' + "; ".join(f'{c["source_name"]}: {c["tt"][k][0]["t"]["name"]}' for c in latest if k in c["tt"]))
+    L += ["", "## Humanizer reviews", ""]
+    for i, profs in sorted(products.items(), key=lambda kv: name(kv[0]).lower()):
+        L.append(f"- [{name(i)}]({BASE_URL}humanizers/{i}/): " + "; ".join(
+            f'#{p["t"]["our_rank"]} of {p["n"]} on {p["c"]["source_name"]}, keeps {p["t"]["judged_meaning"] * 100:.0f}/100 of the meaning, '
+            f'passes detectors {p["t"]["bypass"] * 100:.0f}%' for p in profs))
+    L += ["", "## Method and sources", "",
+          f"- [Methodology]({BASE_URL}methodology/)", f"- [Proofs]({BASE_URL}proofs/): hashes, pinned upstream commits, pre-registration",
+          f"- [About]({BASE_URL}about/): who runs this site", f"- [Source code and data]({REPO_URL})",
+          "- Benchmark data: https://aihumanizerbenchmark.com and https://humanizerbench.com (CC BY 4.0)", ""]
+    (SITE / "llms.txt").write_text("\n".join(L))
 
     (SITE / "404.html").write_text(env.get_template("404.html").render(root="/", canonical=None, title="Page not found",
                                                                         description="", crumbs=[], jsonld=None, **base))
