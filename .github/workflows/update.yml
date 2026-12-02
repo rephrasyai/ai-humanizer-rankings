@@ -1,7 +1,7 @@
 name: update
 
 # Daily: look for new benchmark cycles, judge and score them, verify everything, and commit the new data.
-# Vercel rebuilds the site on every push. Cycles that are already scored are frozen, so a day without a new cycle
+# Vercel rebuilds the site on every push; the same commits are mirrored to the public repository. Cycles that are already scored are frozen, so a day without a new cycle
 # costs nothing.
 on:
   schedule:
@@ -15,8 +15,12 @@ concurrency:
   group: update
   cancel-in-progress: false
 
+env:
+  MIRROR_TOKEN: ${{ secrets.MIRROR_TOKEN }}
+
 jobs:
   update:
+    if: github.repository != 'rephrasyai/ai-humanizer-rankings'   # the public mirror only receives commits
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -41,3 +45,6 @@ jobs:
             git commit -m "Add scored cycles $(date -u +%Y-%m-%d)"
             git push
           fi
+      - name: Mirror to the public repository
+        if: env.MIRROR_TOKEN != ''
+        run: git push "https://x-access-token:${MIRROR_TOKEN}@github.com/rephrasyai/ai-humanizer-rankings.git" HEAD:main
