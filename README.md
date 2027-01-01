@@ -38,7 +38,7 @@ commit, re-checks the benchmarks' own manifest and commit-reveal, checks the met
 
 ## Running the pipeline
 
-Judging needs `OPENAI_API_KEY` and `GOOGLE_API_KEY` (Vertex express key) as GitHub repository secrets, and the Google Cloud project number as the repository variable `GOOGLE_VERTEX_PROJECT` (the second judge runs on Vertex's global endpoint). The daily
+Judging needs `OPENAI_API_KEY` and `GOOGLE_API_KEY` (Vertex express key) as GitHub repository secrets, and the Google Cloud project number as the repository variable `GOOGLE_VERTEX_PROJECT` (the second judge runs on Vertex's global endpoint). With `GOOGLE_API=gemini` and a Gemini API key the same model is called through the Gemini API instead. The daily
 workflow commits new data; Vercel builds the site on every push (`vercel.json`: `python3 -m pipeline.build_site`,
 output `site/`).
 

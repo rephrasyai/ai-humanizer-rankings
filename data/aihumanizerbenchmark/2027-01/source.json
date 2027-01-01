@@ -1,0 +1,60 @@
+{
+ "source": "aihumanizerbenchmark",
+ "cycle": "2027-01",
+ "upstream_folder": "2027-01",
+ "repo": "AIHumanizerBenchmark/AIHumanizerBenchmark",
+ "commit": "0e759d3ceac5aa3a467f5e553dbc25955afa5436",
+ "commit_url": "https://github.com/AIHumanizerBenchmark/AIHumanizerBenchmark/tree/0e759d3ceac5aa3a467f5e553dbc25955afa5436/data/cycles/2027-01",
+ "fetched_at": "2027-01-01T11:03:40+00:00",
+ "files": [
+  {
+   "name": "tests.json",
+   "url": "https://raw.githubusercontent.com/AIHumanizerBenchmark/AIHumanizerBenchmark/0e759d3ceac5aa3a467f5e553dbc25955afa5436/data/cycles/2027-01/tests.json",
+   "sha256": "45ac1414b387beb088c644d6c8907800c45832b2fc34705b4f3a33484daf41de",
+   "bytes": 1702826
+  },
+  {
+   "name": "leaderboard.json",
+   "url": "https://raw.githubusercontent.com/AIHumanizerBenchmark/AIHumanizerBenchmark/0e759d3ceac5aa3a467f5e553dbc25955afa5436/data/cycles/2027-01/leaderboard.json",
+   "sha256": "bb8225c9a9ea56682c6518ef4f58dfe242b2a848cd785c77ca63c5a8cf5869c2",
+   "bytes": 14673
+  },
+  {
+   "name": "commit.json",
+   "url": "https://raw.githubusercontent.com/AIHumanizerBenchmark/AIHumanizerBenchmark/0e759d3ceac5aa3a467f5e553dbc25955afa5436/data/cycles/2027-01/commit.json",
+   "sha256": "d805b2a618f26dc58ea52ba519d8d1e8fba9356aa6aeea3f1a961c17d87c8e95",
+   "bytes": 2409
+  },
+  {
+   "name": "nonce.txt",
+   "url": "https://raw.githubusercontent.com/AIHumanizerBenchmark/AIHumanizerBenchmark/0e759d3ceac5aa3a467f5e553dbc25955afa5436/data/cycles/2027-01/nonce.txt",
+   "sha256": "7fd2b3a6166160f1752dfc3c739a9ac50b76699560c1de39df3ee7e27acf16f6",
+   "bytes": 65
+  },
+  {
+   "name": "samples.json",
+   "url": "https://raw.githubusercontent.com/AIHumanizerBenchmark/AIHumanizerBenchmark/0e759d3ceac5aa3a467f5e553dbc25955afa5436/data/cycles/2027-01/samples.json",
+   "sha256": "64af51f48e250e1da41793125239758bb9d0dfc7d9098d598e85784d31b0fd4d",
+   "bytes": 62905
+  },
+  {
+   "name": "manifest.json",
+   "url": "https://raw.githubusercontent.com/AIHumanizerBenchmark/AIHumanizerBenchmark/0e759d3ceac5aa3a467f5e553dbc25955afa5436/data/cycles/2027-01/manifest.json",
+   "sha256": "506ff64336d49625957569e1f7125d5f7c135692f047a9342f356abebe42855f",
+   "bytes": 5411
+  }
+ ],
+ "checks": {
+  "upstream_manifest": {
+   "tests.json": true,
+   "leaderboard.json": true,
+   "commit.json": true,
+   "nonce.txt": true,
+   "samples.json": true
+  },
+  "commit_reveal": {
+   "committed_at": "2027-01-01",
+   "nonce_sha256_matches": true
+  }
+ }
+}

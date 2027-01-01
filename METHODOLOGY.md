@@ -82,6 +82,8 @@ exactly.
 
 ## Method history
 
+- **January 2027, no change of method:** `gemini-4-neon` was called through Google's Gemini API instead of Vertex AI, because
+  of an access problem with the Vertex key. Model, judge prompt and settings are the same; the hashed method files are unchanged.
 - **Version 2 (2026-12-02):** the second judge is Google `gemini-4-neon` instead of `gemini-3.8-flash`. Both were run on
   every December 2026 text. Flash rated almost everything 5 of 5 and agreed poorly with the GPT judge (0.38 and 0.64);
   Neon agrees much better (0.63 and 0.77) and the rankings barely moved (rank correlation 0.99 and 0.97). The version 1

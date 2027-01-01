@@ -2,6 +2,7 @@
 import hashlib
 import json
 import os
+import re
 import time
 from pathlib import Path
 
@@ -38,6 +39,11 @@ def http_get(url, params=None, as_json=False, tries=4):
             pass
         time.sleep(3 * (attempt + 1))
     raise RuntimeError(f"GET {url} failed after {tries} tries")
+
+
+def without_keys(text):
+    """Vendor error messages can quote the request URL, and Google's carries the API key. Everything in data/ is public."""
+    return re.sub(r"([?&]key=)[^&\s\"'\\)]+", r"\1[removed]", text)
 
 
 def cycle_dir(source, cycle):

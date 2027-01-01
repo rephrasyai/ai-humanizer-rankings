@@ -55,7 +55,8 @@ jobs:
           [ "$(git rev-parse 'HEAD^{tree}')" = "$(git rev-parse 'public^{tree}')" ] && exit 0
           id="Rephrasy"; mail="185676314+rephrasyai@users.noreply.github.com"
           c=$(GIT_AUTHOR_NAME=$id GIT_AUTHOR_EMAIL=$mail GIT_COMMITTER_NAME=$id GIT_COMMITTER_EMAIL=$mail git commit-tree 'HEAD^{tree}' -p public -m "$(git log -1 --format=%s)")
-          git push -q "$url" "$c:refs/heads/main"
+          # checkout stores its own login for github.com, which would win over the token in the URL
+          git -c http.https://github.com/.extraheader= push -q "$url" "$c:refs/heads/main"
       - name: Tell search engines about the new pages (IndexNow)
         if: steps.commit.outputs.changed == 'true'
         run: python -m pipeline.indexnow --wait

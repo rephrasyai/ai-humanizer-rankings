@@ -26,6 +26,16 @@ def list_cycles(source):
     return dict(sorted(found.items()))
 
 
+def missing_files(source, cycle):
+    """Required files the upstream folder does not have yet. Sources create the folder with only commit.json when a run
+    starts and add the results days later, so a listed cycle is not necessarily a published one."""
+    s = SOURCES[source]
+    path = f"{s['cycles_path']}/{list_cycles(source)[cycle]}"
+    items = http_get(f"https://api.github.com/repos/{s['repo']}/contents/{quote(path)}", as_json=True) or []
+    have = {it["name"] for it in items}
+    return [n for n in FILES if n not in have]
+
+
 def get(source, cycle):
     s = SOURCES[source]
     folder = list_cycles(source).get(cycle)

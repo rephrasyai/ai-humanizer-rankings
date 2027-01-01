@@ -1,0 +1,47 @@
+{
+ "source": "humanizerbench",
+ "cycle": "2027-01",
+ "upstream_folder": "January 2027",
+ "repo": "HumanizerBench/humanizerbench",
+ "commit": "a96378c31b1ee194ed8001cf6b5a05d9bf69173f",
+ "commit_url": "https://github.com/HumanizerBench/humanizerbench/tree/a96378c31b1ee194ed8001cf6b5a05d9bf69173f/data/cycles/January%202027",
+ "fetched_at": "2027-01-01T11:15:38+00:00",
+ "files": [
+  {
+   "name": "tests.json",
+   "url": "https://raw.githubusercontent.com/HumanizerBench/humanizerbench/a96378c31b1ee194ed8001cf6b5a05d9bf69173f/data/cycles/January%202027/tests.json",
+   "sha256": "75cddf0cafdc23be9cca94b9488580ea1bbd08f9e81e3490045bfde8105c2a19",
+   "bytes": 2834943
+  },
+  {
+   "name": "leaderboard.json",
+   "url": "https://raw.githubusercontent.com/HumanizerBench/humanizerbench/a96378c31b1ee194ed8001cf6b5a05d9bf69173f/data/cycles/January%202027/leaderboard.json",
+   "sha256": "b914ede00894f8519ca46f86e92ae435a02c35152a9d205153ace43a89a1cb7f",
+   "bytes": 201584
+  },
+  {
+   "name": "commit.json",
+   "url": "https://raw.githubusercontent.com/HumanizerBench/humanizerbench/a96378c31b1ee194ed8001cf6b5a05d9bf69173f/data/cycles/January%202027/commit.json",
+   "sha256": "3887b0ec3eb3bb7aa821d113062d18be980b6a971e5809b3fab02d426e301eae",
+   "bytes": 195
+  },
+  {
+   "name": "nonce.txt",
+   "url": "https://raw.githubusercontent.com/HumanizerBench/humanizerbench/a96378c31b1ee194ed8001cf6b5a05d9bf69173f/data/cycles/January%202027/nonce.txt",
+   "sha256": "e583cd14be6fc43f3cd55ae81274154fd548d7e3f532073e48be5f822f446a14",
+   "bytes": 65
+  },
+  {
+   "name": "samples.json",
+   "url": "https://raw.githubusercontent.com/HumanizerBench/humanizerbench/a96378c31b1ee194ed8001cf6b5a05d9bf69173f/data/cycles/January%202027/samples.json",
+   "sha256": "bef6913cfe99d85c34ded233455731b511cbfd5f5cdbb7b0c4ea0d470bf71486",
+   "bytes": 65293
+  }
+ ],
+ "checks": {
+  "commit_reveal": {
+   "committed_at": "2026-12-30T19:22:25.489Z",
+   "nonce_sha256_matches": true
+  }
+ }
+}
